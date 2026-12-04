@@ -16,17 +16,17 @@ set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
 
 PY=.venv/bin/python
-MONOLISA_DIR="$HOME/.local/share/fonts/MonoLisaCustom"
+REFERENCE_DIR="${SPELLCASTER_REFERENCE_DIR:-$HOME/.local/share/fonts/reference}"
 mkdir -p build
 
 # The reference weight that best matches the one we just built.
-monolisa_for() {
+reference_for() {
   case "$1" in
-    Light)    echo "$MONOLISA_DIR/MonoLisaCustom-Light.ttf" ;;
-    Medium)   echo "$MONOLISA_DIR/MonoLisaCustom-Medium.ttf" ;;
-    SemiBold) echo "$MONOLISA_DIR/MonoLisaCustom-Medium.ttf" ;;
-    Bold)     echo "$MONOLISA_DIR/MonoLisaCustom-Bold.ttf" ;;
-    *)        echo "$MONOLISA_DIR/MonoLisaCustom-Regular.ttf" ;;
+    Light)    echo "$REFERENCE_DIR/reference-Light.ttf" ;;
+    Medium)   echo "$REFERENCE_DIR/reference-Medium.ttf" ;;
+    SemiBold) echo "$REFERENCE_DIR/reference-Medium.ttf" ;;
+    Bold)     echo "$REFERENCE_DIR/reference-Bold.ttf" ;;
+    *)        echo "$REFERENCE_DIR/reference-Regular.ttf" ;;
   esac
 }
 
@@ -64,7 +64,7 @@ case "$cmd" in
     # the pristine build is kept only for ./sc diff, never shown against the target
     [ -f "build/baseline-${weight}.ttf" ] || cp "build/${weight}.ttf" "build/baseline-${weight}.ttf"
     install_fonts
-    $PY make_specimen.py "build/${weight}.ttf" "$(monolisa_for "$weight")" > /dev/null
+    $PY make_specimen.py "build/${weight}.ttf" "$(reference_for "$weight")" > /dev/null
     shoot specimen 1800 1250
     ;;
   install)

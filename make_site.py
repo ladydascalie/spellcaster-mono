@@ -6,8 +6,8 @@ specimen weight switchable, editor sizes, the ligature texture, the weight
 ladder, then the whole character set grouped by Unicode block with a search
 box that takes a character, a code point or a Unicode name. Everything is
 highlighted and grouped at build time with Pygments and the built font's own
-cmap; the client script is only the theme toggle, the weight switch and the
-filter. The TTFs ship beside the page, so nothing on it can fall back to the
+cmap; the client script is only the theme toggle, the weight switch, the filter
+and the click-to-enlarge glyph panel. The TTFs ship beside the page, so nothing on it can fall back to the
 reader's own font.
 
 Usage: .venv/bin/python make_site.py
@@ -309,6 +309,37 @@ OPEN_BLOCKS = {"Basic Latin", "Latin-1 Supplement", "General Punctuation",
                "Arrows", "Mathematical Operators"}
 
 
+def metrics(path: pathlib.Path) -> dict[str, float]:
+    """The vertical grid the specimen draws: ascent, descent, x, cap, advance."""
+    font = TTFont(path)
+    upm = font["head"].unitsPerEm
+    os2 = font["OS/2"]
+    return {
+        "asc": font["hhea"].ascent / upm,
+        "desc": abs(font["hhea"].descent) / upm,
+        "x": os2.sxHeight / upm,
+        "cap": os2.sCapHeight / upm,
+        "adv": font["hmtx"][font.getBestCmap()[ord("A")]][0] / upm,
+    }
+
+
+def guides(m: dict[str, float]) -> str:
+    """Dotted lines at the metrics, drawn inside the glyph box."""
+    def hline(pos: float, label: str) -> str:
+        return (f'<i class="gline" style="bottom:{pos:.3f}em">'
+                f'<span>{label}</span></i>')
+
+    out = [hline(0, "desc"),
+           hline(m["desc"], "base"),
+           hline(m["desc"] + m["x"], f'x {m["x"]:.3f}'),
+           hline(m["desc"] + m["cap"], f'cap {m["cap"]:.3f}'),
+           hline(m["desc"] + m["asc"], f'asc {m["asc"]:.3f}')]
+    out.append(f'<i class="gvline" style="left:{m["adv"]:.3f}em"></i>')
+    out.append(f'<span class="glabel" style="left:{m["adv"]:.3f}em">'
+               f'adv {m["adv"]:.3f}</span>')
+    return "".join(out)
+
+
 def slug(weight: str) -> str:
     return f"SpellcasterMono-{weight}.ttf"
 
@@ -430,7 +461,7 @@ function filter() {
 
 input.addEventListener('input', filter);
 input.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') { input.value = ''; filter(); }
+  if (e.key === 'Escape' && $('#glyph').hidden) { input.value = ''; filter(); }
 });
 $('#open').addEventListener('click', () => {
   if (!input.value) blocks.forEach((b) => { b.open = true; });
@@ -439,12 +470,51 @@ $('#close').addEventListener('click', () => {
   if (!input.value) blocks.forEach((b) => { b.open = false; });
 });
 
+const glyph = $('#glyph');
+const big = $('#big');
+let glyphChar = '';
+const bytes = new TextEncoder();
+
+function show(fig) {
+  const ch = fig.dataset.ch;
+  $$('.cgrid figure.sel').forEach((f) => f.classList.remove('sel'));
+  fig.classList.add('sel');
+  const mark = fig.classList.contains('mark');
+  glyphChar = ch;
+  big.textContent = mark ? 'e' + ch : ch;
+  big.classList.toggle('blank', fig.classList.contains('blank'));
+  $('#gnote').textContent = mark ? 'combining mark, shown on a base letter' : '';
+  $('#gcp').textContent = 'U+' + fig.dataset.cp;
+  $('#gname').textContent = fig.dataset.name || 'no Unicode name';
+  $('#gblock').textContent = fig.closest('details').dataset.block;
+  $('#gdec').textContent = parseInt(fig.dataset.cp, 16);
+  const enc = bytes.encode(ch);
+  $('#gutf').textContent = enc.length
+    ? [...enc].map((b) => b.toString(16).toUpperCase().padStart(2, '0')).join(' ')
+    : 'none, no character';
+  glyph.hidden = false;
+}
+
+function hide() {
+  glyph.hidden = true;
+  $$('.cgrid figure.sel').forEach((f) => f.classList.remove('sel'));
+}
+
 $('.charset').addEventListener('click', (e) => {
   const fig = e.target.closest('figure');
-  if (!fig || !fig.dataset.ch) return;
-  navigator.clipboard?.writeText(fig.dataset.ch);
-  fig.classList.add('copied');
-  setTimeout(() => fig.classList.remove('copied'), 700);
+  if (fig) show(fig);
+});
+$('#gclose').addEventListener('click', hide);
+$('#ggrid').addEventListener('change', (e) => {
+  root.classList.toggle('nogrid', !e.target.checked);
+});
+$('#gcopy').addEventListener('click', (e) => {
+  navigator.clipboard?.writeText(glyphChar);
+  e.target.textContent = 'copied';
+  setTimeout(() => { e.target.textContent = 'copy'; }, 900);
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') hide();
 });
 """
 
@@ -512,7 +582,8 @@ nav a:hover { color:var(--accent); }
 .codehead b { color:var(--fg); font-weight:600; }
 .codehead span { text-transform:none; letter-spacing:.02em; color:var(--faint);
   font-size:11px; }
-.codebox pre { margin:0; padding:12px 14px; font-size:14.5px; line-height:1.65; }
+.codebox pre { margin:0; padding:12px 14px; font-family:var(--spec);
+  font-size:14.5px; line-height:1.65; }
 .codebox .ln { color:var(--faint); user-select:none; }
 .codebox.tight pre { line-height:1.38; }
 
@@ -559,13 +630,55 @@ details.block .cnt { color:var(--faint); font-size:11px; }
   display:flex; flex-direction:column; align-items:center;
   padding:11px 2px 6px; cursor:pointer; }
 .cgrid figure:hover { background:var(--surface2); }
-.cgrid figure.copied { background:var(--accent); color:var(--bg); }
+.cgrid figure.sel { background:var(--surface2);
+  box-shadow:inset 0 0 0 1px var(--accent); }
 .cgrid figure span { font-family:var(--spec); font-size:21px;
   line-height:1.25; min-height:26px; }
 .cgrid figure.blank span { border-bottom:1px dotted var(--faint); min-width:22px; }
 .cgrid figcaption { font:9px/1.6 ui-monospace,monospace; color:var(--faint);
   letter-spacing:.02em; }
-.cgrid figure.copied figcaption { color:var(--bg); }
+#glyph { position:fixed; top:64px; right:16px; bottom:16px;
+  width:min(400px, calc(100vw - 32px)); z-index:4; display:flex;
+  flex-direction:column; padding:14px 18px 18px; background:var(--surface);
+  border:1px solid var(--border); border-radius:10px; overflow:auto;
+  box-shadow:0 18px 60px rgba(0, 0, 0, .45); }
+#glyph[hidden] { display:none; }
+#glyph header { display:flex; align-items:baseline; justify-content:space-between;
+  gap:12px; border-bottom:1px solid var(--border); padding-bottom:10px; }
+#gcp { font:600 12px/1.4 ui-monospace,monospace; letter-spacing:.1em; }
+#glyph header button, #gcopy { border:1px solid var(--border); background:transparent;
+  color:var(--dim); font:11px/1 ui-monospace,monospace; padding:6px 10px;
+  border-radius:5px; cursor:pointer; }
+#glyph header button:hover, #gcopy:hover { color:var(--fg); border-color:var(--accent); }
+.bigshelf { flex:1; display:grid; place-items:center; min-height:200px;
+  padding:10px 0; }
+.glyphbox { position:relative; font-size:min(40vh, 300px); width:.64em;
+  height:1.38em; }
+#big { display:block; font-family:var(--spec); font-size:1em;
+  line-height:1.38; white-space:nowrap; }
+#big.blank { position:absolute; left:0; bottom:.295em; width:.45em; height:0;
+  border-bottom:3px dotted var(--faint); }
+.gline { position:absolute; left:0; right:0; border-top:1px dotted var(--faint); }
+.gvline { position:absolute; top:0; bottom:0; border-left:1px dotted var(--faint); }
+.gline span, .glabel { position:absolute; left:100%%; margin-left:7px;
+  font:9px/1 ui-monospace,monospace; color:var(--faint); white-space:nowrap; }
+.gline span { top:-5px; }
+.glabel { bottom:-15px; transform:translateX(-50%%); }
+html.nogrid .gline, html.nogrid .gvline, html.nogrid .glabel { display:none; }
+.ghead { display:flex; align-items:center; gap:10px; }
+.gtoggle { display:flex; align-items:center; gap:5px; color:var(--dim);
+  font:11px/1 ui-monospace,monospace; cursor:pointer; }
+.gtoggle input { accent-color:var(--accent); margin:0; }
+.bignote { margin:0; text-align:center; color:var(--faint);
+  font:11px/1.5 ui-monospace,monospace; }
+.bignote:empty { display:none; }
+#glyph dl { display:grid; grid-template-columns:auto 1fr; gap:3px 14px; margin:0 0 16px; }
+#glyph dt { color:var(--faint); font:10px/1.7 ui-monospace,monospace;
+  letter-spacing:.1em; text-transform:uppercase; }
+#glyph dd { margin:0; font:12px/1.7 ui-monospace,monospace; word-break:break-word; }
+#gcopy { align-self:flex-start; }
+@media (max-width:520px) { #glyph { top:0; right:0; bottom:0; width:100vw;
+  border:0; border-radius:0; } }
 
 .dl { display:flex; flex-wrap:wrap; gap:10px; }
 .dl a { border:1px solid var(--border); border-radius:6px; padding:7px 12px; }
@@ -599,6 +712,7 @@ def main() -> None:
         for lang, lexer, src, note in SAMPLES)
 
     all_blocks = blocks_of(cmap)
+    guide_html = guides(metrics(BUILD / built("Regular")))
     doc = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -670,6 +784,26 @@ it.</p>
 &copy; The Fira Code Project Authors.
 <a href="https://github.com/ladydascalie/spellcaster-mono">source</a></footer>
 </div>
+
+<aside id="glyph" hidden>
+<header><span id="gcp">U+0000</span>
+<div class="ghead">
+<label class="gtoggle"><input type="checkbox" id="ggrid" checked> grid</label>
+<button id="gclose">close</button>
+</div></header>
+<div class="bigshelf">
+<div class="glyphbox" id="gbox">{guide_html}<span id="big"></span></div>
+</div>
+<p id="gnote" class="bignote"></p>
+<dl>
+<dt>name</dt><dd id="gname"></dd>
+<dt>block</dt><dd id="gblock"></dd>
+<dt>decimal</dt><dd id="gdec"></dd>
+<dt>utf-8</dt><dd id="gutf"></dd>
+</dl>
+<button id="gcopy">copy</button>
+</aside>
+
 <script>
 {SCRIPT}
 </script>

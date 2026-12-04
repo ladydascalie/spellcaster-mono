@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightLongSquiggleArrow" format="2">
+  <advance width="1200"/>
+  <unicode hex="27FF"/>
+  <outline>
+    <contour>
+      <point x="0" y="568" type="line"/>
+      <point x="183" y="566" type="line"/>
+      <point x="294" y="677" type="line"/>
+      <point x="499" y="472" type="line"/>
+      <point x="705" y="677" type="line"/>
+      <point x="814" y="568" type="line"/>
+      <point x="1066" y="568" type="line"/>
+      <point x="1066" y="684" type="line"/>
+      <point x="862" y="684" type="line"/>
+      <point x="705" y="841" type="line"/>
+      <point x="499" y="636" type="line"/>
+      <point x="294" y="841" type="line"/>
+      <point x="137" y="684" type="line"/>
+      <point x="0" y="684" type="line"/>
+    </contour>
+    <component base="_part.arrowhead1" xOffset="309"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2022/05/22 20:54:11</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

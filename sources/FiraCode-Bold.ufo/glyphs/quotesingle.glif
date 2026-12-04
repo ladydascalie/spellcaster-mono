@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotesingle" format="2">
+  <advance width="1200"/>
+  <unicode hex="0027"/>
+  <outline>
+    <contour>
+      <point x="487" y="916" type="line"/>
+      <point x="711" y="916" type="line"/>
+      <point x="749" y="1471" type="line"/>
+      <point x="449" y="1471" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Umacron-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="04EE"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="620" y="1374" name="top"/>
+  <outline>
+    <component base="U-cy"/>
+    <component base="macron.case" xOffset="24"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

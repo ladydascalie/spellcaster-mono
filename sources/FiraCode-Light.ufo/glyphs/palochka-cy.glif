@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="palochka-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="04CF"/>
+  <anchor x="724" y="0" name="bottom"/>
+  <anchor x="1116" y="766" name="center"/>
+  <anchor x="524" y="766" name="middle"/>
+  <anchor x="535" y="1475" name="top"/>
+  <anchor x="675" y="1475" name="topright"/>
+  <outline>
+    <component base="l"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

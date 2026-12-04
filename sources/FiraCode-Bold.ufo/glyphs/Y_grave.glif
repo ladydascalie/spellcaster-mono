@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ygrave" format="2">
+  <advance width="1200"/>
+  <unicode hex="1EF2"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="600" y="1374" name="top"/>
+  <anchor x="-16" y="1374" name="topleft"/>
+  <outline>
+    <component base="Y"/>
+    <component base="grave.case" xOffset="-10" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

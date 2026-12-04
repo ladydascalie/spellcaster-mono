@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etapsiliypogegrammeni" format="2">
+  <advance width="1200"/>
+  <unicode hex="1F90"/>
+  <anchor x="418" y="-407" name="bottom"/>
+  <anchor x="687" y="1662" name="top"/>
+  <outline>
+    <component base="eta"/>
+    <component base="psili" xOffset="87" yOffset="-12"/>
+    <component base="ypogegrammenicomb" xOffset="-206"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

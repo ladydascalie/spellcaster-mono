@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_slash.liga" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="-277" y="1215" type="line"/>
+      <point x="-1061" y="733" type="line"/>
+      <point x="-1061" y="510" type="line"/>
+      <point x="-25" y="-129" type="line"/>
+      <point x="117" y="96" type="line"/>
+      <point x="-788" y="623" type="line"/>
+      <point x="-139" y="997" type="line"/>
+    </contour>
+    <contour>
+      <point x="45" y="-345" type="line"/>
+      <point x="943" y="1507" type="line"/>
+      <point x="698" y="1620" type="line"/>
+      <point x="-202" y="-232" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

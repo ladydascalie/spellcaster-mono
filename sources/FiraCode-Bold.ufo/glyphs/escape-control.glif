@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="escape-control" format="2">
+  <advance width="1200"/>
+  <unicode hex="241B"/>
+  <anchor x="1032.32" y="458.0" name="bottom"/>
+  <anchor x="314.82" y="458.0" name="ogonek"/>
+  <anchor x="1038.26" y="911.42" name="top"/>
+  <anchor x="54.78" y="911.42" name="topleft"/>
+  <outline>
+    <component base="E" xScale="0.33" yScale="0.33" yOffset="458"/>
+    <component base="S" xScale="0.33" yScale="0.33" xOffset="400" yOffset="458"/>
+    <component base="C" xScale="0.33" yScale="0.33" xOffset="800" yOffset="458"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>E</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>S</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>C</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

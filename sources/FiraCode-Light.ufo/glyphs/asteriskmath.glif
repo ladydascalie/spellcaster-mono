@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asteriskmath" format="2">
+  <advance width="1200"/>
+  <unicode hex="2217"/>
+  <outline>
+    <contour>
+      <point x="547" y="747" type="line"/>
+      <point x="206" y="961" type="line"/>
+      <point x="138" y="847" type="line"/>
+      <point x="495" y="658" type="line"/>
+      <point x="138" y="464" type="line"/>
+      <point x="206" y="352" type="line"/>
+      <point x="547" y="567" type="line"/>
+      <point x="536" y="163" type="line"/>
+      <point x="663" y="163" type="line"/>
+      <point x="653" y="567" type="line"/>
+      <point x="994" y="352" type="line"/>
+      <point x="1060" y="464" type="line"/>
+      <point x="704" y="658" type="line"/>
+      <point x="1060" y="847" type="line"/>
+      <point x="994" y="961" type="line"/>
+      <point x="653" y="747" type="line"/>
+      <point x="663" y="1151" type="line"/>
+      <point x="536" y="1151" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2022/05/22 20:54:11</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

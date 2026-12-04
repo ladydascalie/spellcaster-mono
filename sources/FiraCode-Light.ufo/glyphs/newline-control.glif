@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="newline-control" format="2">
+  <advance width="1200"/>
+  <unicode hex="2424"/>
+  <anchor x="821.43" y="458.0" name="bottom"/>
+  <anchor x="719.46" y="911.42" name="top"/>
+  <anchor x="912.18" y="707.48" name="center"/>
+  <anchor x="772.92" y="911.42" name="topright"/>
+  <outline>
+    <component base="N" xScale="0.33" yScale="0.33" xOffset="200" yOffset="458"/>
+    <component base="L" xScale="0.33" yScale="0.33" xOffset="600" yOffset="458"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>N</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>L</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

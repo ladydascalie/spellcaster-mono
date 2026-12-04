@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Germandbls" format="2">
+  <advance width="1200"/>
+  <unicode hex="1E9E"/>
+  <outline>
+    <contour>
+      <point x="553" y="1425" type="curve" smooth="yes"/>
+      <point x="231" y="1425"/>
+      <point x="65" y="1256"/>
+      <point x="65" y="978" type="curve" smooth="yes"/>
+      <point x="65" y="17" type="line"/>
+      <point x="393" y="17" type="line"/>
+      <point x="393" y="986" type="line" smooth="yes"/>
+      <point x="393" y="1124"/>
+      <point x="451" y="1185"/>
+      <point x="573" y="1185" type="curve" smooth="yes"/>
+      <point x="667" y="1185"/>
+      <point x="748" y="1167"/>
+      <point x="825" y="1140" type="curve"/>
+      <point x="549" y="812" type="line"/>
+      <point x="549" y="639" type="line"/>
+      <point x="779" y="623"/>
+      <point x="879" y="552"/>
+      <point x="879" y="412" type="curve" smooth="yes"/>
+      <point x="879" y="282"/>
+      <point x="801" y="229"/>
+      <point x="697" y="229" type="curve" smooth="yes"/>
+      <point x="643" y="229"/>
+      <point x="605" y="239"/>
+      <point x="573" y="253" type="curve"/>
+      <point x="477" y="37" type="line"/>
+      <point x="539" y="5"/>
+      <point x="629" y="-17"/>
+      <point x="739" y="-17" type="curve" smooth="yes"/>
+      <point x="1003" y="-17"/>
+      <point x="1221" y="126"/>
+      <point x="1221" y="406" type="curve" smooth="yes"/>
+      <point x="1221" y="649"/>
+      <point x="1064" y="760"/>
+      <point x="833" y="796" type="curve"/>
+      <point x="1127" y="1135" type="line"/>
+      <point x="1127" y="1284" type="line"/>
+      <point x="964" y="1361"/>
+      <point x="791" y="1425"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

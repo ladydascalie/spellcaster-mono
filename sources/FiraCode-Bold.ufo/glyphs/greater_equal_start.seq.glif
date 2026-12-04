@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greater_equal_start.seq" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="1220" y="953" type="line"/>
+      <point x="630" y="953" type="line"/>
+      <point x="630" y="707" type="line"/>
+      <point x="1220" y="707" type="line"/>
+    </contour>
+    <contour>
+      <point x="1220" y="534" type="line"/>
+      <point x="630" y="534" type="line"/>
+      <point x="630" y="288" type="line"/>
+      <point x="1220" y="288" type="line"/>
+    </contour>
+    <component base="_part.arrowhead3"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

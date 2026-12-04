@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tironiansignet" format="2">
+  <advance width="1200"/>
+  <unicode hex="204A"/>
+  <outline>
+    <contour>
+      <point x="529" y="-471" type="line"/>
+      <point x="1045" y="839" type="line"/>
+      <point x="1045" y="1053" type="line"/>
+      <point x="116" y="1053" type="line"/>
+      <point x="116" y="815" type="line"/>
+      <point x="725" y="815" type="line"/>
+      <point x="229" y="-379" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

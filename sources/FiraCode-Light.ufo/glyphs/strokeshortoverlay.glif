@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="strokeshortoverlay" format="2">
+  <unicode hex="0335"/>
+  <outline>
+    <contour>
+      <point x="926" y="552" type="line"/>
+      <point x="926" y="671" type="line"/>
+      <point x="270" y="671" type="line"/>
+      <point x="270" y="552" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:02:26</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>1200</integer>
+    </dict>
+  </lib>
+</glyph>

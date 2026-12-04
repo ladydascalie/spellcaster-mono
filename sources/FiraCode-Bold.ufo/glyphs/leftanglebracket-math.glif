@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftanglebracket-math" format="2">
+  <advance width="1200"/>
+  <unicode hex="27E8"/>
+  <outline>
+    <contour>
+      <point x="935" y="-224" type="line"/>
+      <point x="607" y="695" type="line"/>
+      <point x="935" y="1612" type="line"/>
+      <point x="715" y="1688" type="line"/>
+      <point x="291" y="794" type="line"/>
+      <point x="291" y="594" type="line"/>
+      <point x="715" y="-299" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

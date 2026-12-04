@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plus_plus_plus.liga" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="-469" y="498" type="line"/>
+      <point x="267" y="498" type="line"/>
+      <point x="267" y="90" type="line"/>
+      <point x="531" y="90" type="line"/>
+      <point x="531" y="498" type="line"/>
+      <point x="934" y="498" type="line"/>
+      <point x="934" y="742" type="line"/>
+      <point x="531" y="742" type="line"/>
+      <point x="531" y="1149" type="line"/>
+      <point x="267" y="1149" type="line"/>
+      <point x="267" y="742" type="line"/>
+      <point x="-469" y="742" type="line"/>
+      <point x="-469" y="1149" type="line"/>
+      <point x="-733" y="1149" type="line"/>
+      <point x="-733" y="742" type="line"/>
+      <point x="-1469" y="742" type="line"/>
+      <point x="-1469" y="1149" type="line"/>
+      <point x="-1733" y="1149" type="line"/>
+      <point x="-1733" y="742" type="line"/>
+      <point x="-2134" y="742" type="line"/>
+      <point x="-2134" y="498" type="line"/>
+      <point x="-1733" y="498" type="line"/>
+      <point x="-1733" y="90" type="line"/>
+      <point x="-1469" y="90" type="line"/>
+      <point x="-1469" y="498" type="line"/>
+      <point x="-733" y="498" type="line"/>
+      <point x="-733" y="90" type="line"/>
+      <point x="-469" y="90" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

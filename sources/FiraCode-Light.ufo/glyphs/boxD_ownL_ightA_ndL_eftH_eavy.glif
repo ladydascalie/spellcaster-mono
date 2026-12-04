@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="boxDownLightAndLeftHeavy" format="2">
+  <advance width="1200"/>
+  <unicode hex="2511"/>
+  <outline>
+    <contour>
+      <point x="680" y="940" type="line"/>
+      <point x="-10" y="940" type="line"/>
+      <point x="-10" y="460" type="line"/>
+      <point x="520" y="460" type="line"/>
+      <point x="520" y="-1000" type="line"/>
+      <point x="680" y="-1000" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:01:33</string>
+    </dict>
+  </lib>
+</glyph>

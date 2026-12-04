@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhopsili" format="2">
+  <advance width="1200"/>
+  <unicode hex="1FE4"/>
+  <anchor x="600" y="-386" name="bottom"/>
+  <anchor x="681" y="1572" name="top"/>
+  <outline>
+    <component base="rho"/>
+    <component base="psili" xOffset="72"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

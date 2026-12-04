@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upTipRightArrow" format="2">
+  <advance width="1200"/>
+  <unicode hex="21B1"/>
+  <outline>
+    <component base="downTipLeftArrow" xScale="-1.0" yScale="-1.0" xOffset="1200.0" yOffset="1374.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/07 15:56:08</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

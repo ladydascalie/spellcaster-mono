@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="boxLightUp" format="2">
+  <advance width="1200"/>
+  <unicode hex="2575"/>
+  <outline>
+    <contour>
+      <point x="680" y="2000" type="line"/>
+      <point x="520" y="2000" type="line"/>
+      <point x="520" y="620" type="line"/>
+      <point x="680" y="620" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:01:51</string>
+    </dict>
+  </lib>
+</glyph>

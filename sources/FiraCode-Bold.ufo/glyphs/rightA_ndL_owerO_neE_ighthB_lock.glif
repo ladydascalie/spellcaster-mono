@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightAndLowerOneEighthBlock" format="2">
+  <advance width="1200"/>
+  <unicode hex="1FB7F"/>
+  <outline>
+    <contour>
+      <point x="1200" y="1800" type="line"/>
+      <point x="1050" y="1800" type="line"/>
+      <point x="1050" y="-300" type="line"/>
+      <point x="0" y="-300" type="line"/>
+      <point x="0" y="-600" type="line"/>
+      <point x="1200" y="-600" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Symbol</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2024/01/02 16:08:46</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Geometry</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etapsilioxia" format="2">
+  <advance width="1200"/>
+  <unicode hex="1F2C"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="1116" y="0" name="bottomright"/>
+  <anchor x="600" y="688" name="center"/>
+  <anchor x="-370" y="1380" name="top"/>
+  <anchor x="84" y="1374" name="topleft"/>
+  <outline>
+    <component base="Eta"/>
+    <component base="psilioxia" xOffset="-915" yOffset="-290"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>topleft</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>psilioxia</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>Etatonos</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

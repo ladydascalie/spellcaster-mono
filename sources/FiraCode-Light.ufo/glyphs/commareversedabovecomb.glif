@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commareversedabovecomb" format="2">
+  <unicode hex="0314"/>
+  <anchor x="598" y="1050" name="_top"/>
+  <outline>
+    <component base="commaaccent" xScale="-1" xOffset="1088" yOffset="1653"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/05/10 18:31:50</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>1200</integer>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

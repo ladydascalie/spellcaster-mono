@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondasiaoxia" format="2">
+  <advance width="1200"/>
+  <unicode hex="1F55"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="633" y="1662" name="top"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="dasiaoxia" xOffset="30" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

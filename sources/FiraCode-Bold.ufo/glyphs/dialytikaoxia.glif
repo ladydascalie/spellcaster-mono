@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dialytikaoxia" format="2">
+  <advance width="1200"/>
+  <unicode hex="1FEE"/>
+  <anchor x="606" y="1062" name="_top"/>
+  <outline>
+    <component base="dieresisacutecomb"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:02:26</string>
+    </dict>
+  </lib>
+</glyph>

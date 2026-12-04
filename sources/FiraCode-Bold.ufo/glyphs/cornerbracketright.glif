@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cornerbracketright" format="2">
+  <advance width="1200"/>
+  <unicode hex="300D"/>
+  <outline>
+    <contour>
+      <point x="688" y="1410" type="line"/>
+      <point x="390" y="1410" type="line"/>
+      <point x="390" y="-10" type="line"/>
+      <point x="72" y="-10" type="line"/>
+      <point x="72" y="-246" type="line"/>
+      <point x="688" y="-246" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/05/10 14:34:25</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

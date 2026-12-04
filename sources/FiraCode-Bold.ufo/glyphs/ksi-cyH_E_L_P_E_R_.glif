@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ksi-cyHELPER" format="2">
+  <advance width="1200"/>
+  <anchor x="584" y="1050" name="top"/>
+  <outline>
+    <contour>
+      <point x="428" y="-449" type="curve"/>
+      <point x="514" y="-261" type="line"/>
+      <point x="464" y="-236"/>
+      <point x="439" y="-211"/>
+      <point x="439" y="-180" type="curve" smooth="yes"/>
+      <point x="439" y="-138"/>
+      <point x="470" y="-116"/>
+      <point x="672" y="-66" type="curve" smooth="yes"/>
+      <point x="922" y="-4"/>
+      <point x="1075" y="71"/>
+      <point x="1075" y="281" type="curve" smooth="yes"/>
+      <point x="1075" y="457"/>
+      <point x="950" y="564"/>
+      <point x="738" y="564" type="curve" smooth="yes"/>
+      <point x="664" y="564" type="line"/>
+      <point x="1015" y="828" type="line"/>
+      <point x="1015" y="1050" type="line"/>
+      <point x="152" y="1050" type="line"/>
+      <point x="152" y="823" type="line"/>
+      <point x="649" y="823" type="line"/>
+      <point x="297" y="538" type="line"/>
+      <point x="297" y="354" type="line"/>
+      <point x="620" y="354" type="line" smooth="yes"/>
+      <point x="701" y="354"/>
+      <point x="735" y="332"/>
+      <point x="735" y="285" type="curve" smooth="yes"/>
+      <point x="735" y="220"/>
+      <point x="682" y="190"/>
+      <point x="464" y="135" type="curve" smooth="yes"/>
+      <point x="210" y="71"/>
+      <point x="123" y="-14"/>
+      <point x="123" y="-146" type="curve" smooth="yes"/>
+      <point x="123" y="-287"/>
+      <point x="243" y="-382"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

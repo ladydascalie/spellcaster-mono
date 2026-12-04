@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omicronpsilioxia" format="2">
+  <advance width="1200"/>
+  <unicode hex="1F4C"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="892" y="332" name="horn"/>
+  <anchor x="-170" y="1392" name="top"/>
+  <anchor x="217" y="1374" name="topleft"/>
+  <outline>
+    <component base="Omicron"/>
+    <component base="psilioxia" xOffset="-687" yOffset="-191"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>psilioxia</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

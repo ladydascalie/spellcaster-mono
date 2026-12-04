@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upBetweenTwoHorizontalBarsArrowHead" format="2">
+  <advance width="1200"/>
+  <unicode hex="2324"/>
+  <outline>
+    <contour>
+      <point x="-75" y="1310" type="line"/>
+      <point x="-75" y="1200" type="line"/>
+      <point x="359" y="1200" type="line"/>
+      <point x="359" y="1310" type="line"/>
+    </contour>
+    <contour>
+      <point x="841" y="1310" type="line"/>
+      <point x="841" y="1200" type="line"/>
+      <point x="1275" y="1200" type="line"/>
+      <point x="1275" y="1310" type="line"/>
+    </contour>
+    <component base="asciicircum" yOffset="-352"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

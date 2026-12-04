@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u1F10D" format="2">
+  <advance width="1200"/>
+  <unicode hex="1F10D"/>
+  <outline>
+    <contour>
+      <point x="756" y="913" type="line"/>
+      <point x="378" y="505" type="line"/>
+      <point x="447" y="436" type="line"/>
+      <point x="816" y="841" type="line"/>
+    </contour>
+    <component base="zerosuperior" yOffset="-278"/>
+    <component base="_part.circle"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>zerosuperior</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2022/05/22 20:54:11</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PCC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

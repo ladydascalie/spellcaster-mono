@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar_equal_start.seq" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="600" y="752" type="line"/>
+      <point x="1220" y="752" type="line"/>
+      <point x="1220" y="868" type="line"/>
+      <point x="600" y="868" type="line"/>
+    </contour>
+    <contour>
+      <point x="600" y="384" type="line"/>
+      <point x="1220" y="384" type="line"/>
+      <point x="1220" y="500" type="line"/>
+      <point x="600" y="500" type="line"/>
+    </contour>
+    <component base="_part.bar"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

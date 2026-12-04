@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="revlogicalnot" format="2">
+  <advance width="1200"/>
+  <unicode hex="2310"/>
+  <outline>
+    <contour>
+      <point x="950" y="676" type="line"/>
+      <point x="250" y="676" type="line"/>
+      <point x="250" y="287" type="line"/>
+      <point x="373" y="287" type="line"/>
+      <point x="373" y="563" type="line"/>
+      <point x="950" y="563" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:00:53</string>
+    </dict>
+  </lib>
+</glyph>

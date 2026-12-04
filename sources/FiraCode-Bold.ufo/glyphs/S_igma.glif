@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sigma" format="2">
+  <advance width="1200"/>
+  <unicode hex="03A3"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="600" y="1374" name="top"/>
+  <outline>
+    <contour>
+      <point x="845" y="616" type="line"/>
+      <point x="845" y="745" type="line"/>
+      <point x="473" y="1137" type="line"/>
+      <point x="1091" y="1137" type="line"/>
+      <point x="1091" y="1374" type="line"/>
+      <point x="109" y="1374" type="line"/>
+      <point x="109" y="1137" type="line"/>
+      <point x="533" y="676" type="line"/>
+      <point x="109" y="238" type="line"/>
+      <point x="109" y="0" type="line"/>
+      <point x="1091" y="0" type="line"/>
+      <point x="1091" y="243" type="line"/>
+      <point x="469" y="243" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

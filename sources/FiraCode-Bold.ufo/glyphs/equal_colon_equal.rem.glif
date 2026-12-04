@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal_colon_equal.rem" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="-1041" y="949" type="line"/>
+      <point x="-2214" y="949" type="line"/>
+      <point x="-2214" y="702" type="line"/>
+      <point x="-1041" y="702" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1041" y="531" type="line"/>
+      <point x="-2214" y="531" type="line"/>
+      <point x="-2214" y="286" type="line"/>
+      <point x="-1041" y="286" type="line"/>
+    </contour>
+    <component base="colon_equal.liga" xOffset="-41"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>colon_equal.liga</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rcommaaccent" format="2">
+  <advance width="1200"/>
+  <unicode hex="0157"/>
+  <anchor x="448" y="0" name="bottom"/>
+  <anchor x="650" y="1050" name="top"/>
+  <outline>
+    <component base="r"/>
+    <component base="commaaccent" xOffset="-154"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

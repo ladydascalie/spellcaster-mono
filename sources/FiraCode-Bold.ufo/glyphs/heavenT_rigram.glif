@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="heavenTrigram" format="2">
+  <advance width="1200"/>
+  <unicode hex="2630"/>
+  <outline>
+    <contour>
+      <point x="1104" y="1169" type="line"/>
+      <point x="96" y="1169" type="line"/>
+      <point x="96" y="922" type="line"/>
+      <point x="1104" y="922" type="line"/>
+    </contour>
+    <contour>
+      <point x="1104" y="330" type="line"/>
+      <point x="96" y="330" type="line"/>
+      <point x="96" y="84" type="line"/>
+      <point x="1104" y="84" type="line"/>
+    </contour>
+    <contour>
+      <point x="1104" y="751" type="line"/>
+      <point x="96" y="751" type="line"/>
+      <point x="96" y="503" type="line"/>
+      <point x="1104" y="503" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/15 16:46:34</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

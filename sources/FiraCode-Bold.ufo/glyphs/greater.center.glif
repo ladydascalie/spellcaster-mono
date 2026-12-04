@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greater.center" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="103" y="1264" type="line"/>
+      <point x="103" y="981" type="line"/>
+      <point x="797" y="628" type="line"/>
+      <point x="103" y="274" type="line"/>
+      <point x="103" y="-14" type="line"/>
+      <point x="1119" y="515" type="line"/>
+      <point x="1119" y="741" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/07 15:56:08</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

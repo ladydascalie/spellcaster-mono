@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dong" format="2">
+  <advance width="1200"/>
+  <unicode hex="20AB"/>
+  <anchor x="617" y="113" name="bottom"/>
+  <anchor x="617" y="639" name="center"/>
+  <anchor x="617" y="1588" name="top"/>
+  <anchor x="1067" y="1588" name="topright"/>
+  <outline>
+    <contour>
+      <point x="170" y="-119" type="line"/>
+      <point x="998" y="-119" type="line"/>
+      <point x="998" y="0" type="line"/>
+      <point x="170" y="0" type="line"/>
+    </contour>
+    <component base="dcroat" yOffset="113"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

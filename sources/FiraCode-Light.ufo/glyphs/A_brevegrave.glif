@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abrevegrave" format="2">
+  <advance width="1200"/>
+  <unicode hex="1EB0"/>
+  <anchor x="595" y="0" name="bottom"/>
+  <anchor x="1100" y="0" name="ogonek"/>
+  <anchor x="600" y="1374" name="top"/>
+  <anchor x="406" y="1374" name="topleft"/>
+  <outline>
+    <component base="A"/>
+    <component base="brevecomb_gravecomb.case"/>
+  </outline>
+</glyph>

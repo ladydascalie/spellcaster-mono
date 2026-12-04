@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="RdoubleStruck" format="2">
+  <advance width="1200"/>
+  <unicode hex="211D"/>
+  <outline>
+    <contour>
+      <point x="602" y="525" type="line"/>
+      <point x="903" y="0" type="line"/>
+      <point x="1274" y="0" type="line"/>
+      <point x="911" y="579" type="line"/>
+    </contour>
+    <component base="PdoubleStruck"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

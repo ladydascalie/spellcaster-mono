@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotless" format="2">
+  <advance width="1200"/>
+  <unicode hex="0131"/>
+  <anchor x="738" y="0" name="ogonek"/>
+  <anchor x="604" y="1050" name="top"/>
+  <outline>
+    <contour>
+      <point x="718" y="1050" type="line"/>
+      <point x="272" y="1050" type="line"/>
+      <point x="272" y="942" type="line"/>
+      <point x="594" y="942" type="line"/>
+      <point x="594" y="108" type="line"/>
+      <point x="262" y="108" type="line"/>
+      <point x="262" y="0" type="line"/>
+      <point x="1023" y="0" type="line"/>
+      <point x="1023" y="108" type="line"/>
+      <point x="718" y="108" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

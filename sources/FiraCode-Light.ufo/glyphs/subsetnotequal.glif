@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="subsetnotequal" format="2">
+  <advance width="1200"/>
+  <unicode hex="228A"/>
+  <outline>
+    <contour>
+      <point x="130" y="104" type="line"/>
+      <point x="130" y="0" type="line"/>
+      <point x="1068" y="0" type="line"/>
+      <point x="1068" y="104" type="line"/>
+    </contour>
+    <contour>
+      <point x="542" y="-160" type="line"/>
+      <point x="764" y="214" type="line"/>
+      <point x="663" y="265" type="line"/>
+      <point x="436" y="-107" type="line"/>
+    </contour>
+    <component base="subset" yOffset="100"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/15 16:46:34</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

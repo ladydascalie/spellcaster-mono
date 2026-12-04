@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="notsimilar" format="2">
+  <advance width="1200"/>
+  <unicode hex="2241"/>
+  <outline>
+    <contour>
+      <point x="669" y="1074" type="line"/>
+      <point x="425" y="167" type="line"/>
+      <point x="506" y="146" type="line"/>
+      <point x="750" y="1054" type="line"/>
+    </contour>
+    <component base="asciitilde"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2022/05/22 20:54:11</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

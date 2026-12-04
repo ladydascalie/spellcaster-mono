@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphadasiaperispomeniypogegrammeni" format="2">
+  <advance width="1200"/>
+  <unicode hex="1F87"/>
+  <anchor x="771" y="-407" name="bottom"/>
+  <anchor x="564" y="1889" name="top"/>
+  <outline>
+    <component base="alpha"/>
+    <component base="dasiaperispomeni" xOffset="-34" yOffset="-12"/>
+    <component base="ypogegrammenicomb" xOffset="147"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

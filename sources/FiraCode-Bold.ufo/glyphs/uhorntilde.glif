@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorntilde" format="2">
+  <advance width="1200"/>
+  <unicode hex="1EEF"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="1040" y="0" name="horn"/>
+  <anchor x="1080" y="0" name="ogonek"/>
+  <anchor x="600" y="1050" name="top"/>
+  <outline>
+    <component base="u"/>
+    <component base="horncomb" xOffset="440"/>
+    <component base="tilde" yOffset="-12"/>
+  </outline>
+</glyph>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign_numbersign_numbersign.liga.rem" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="879" y="885" type="line"/>
+      <point x="879" y="1094" type="line"/>
+      <point x="652" y="1094" type="line"/>
+      <point x="692" y="1374" type="line"/>
+      <point x="430" y="1374" type="line"/>
+      <point x="391" y="1094" type="line"/>
+      <point x="-60" y="1094" type="line"/>
+      <point x="-20" y="1374" type="line"/>
+      <point x="-282" y="1374" type="line"/>
+      <point x="-321" y="1094" type="line"/>
+      <point x="-770" y="1094" type="line"/>
+      <point x="-730" y="1374" type="line"/>
+      <point x="-992" y="1374" type="line"/>
+      <point x="-1031" y="1094" type="line"/>
+      <point x="-1480" y="1094" type="line"/>
+      <point x="-1440" y="1374" type="line"/>
+      <point x="-1702" y="1374" type="line"/>
+      <point x="-1741" y="1094" type="line"/>
+      <point x="-2003" y="1094" type="line"/>
+      <point x="-2003" y="885" type="line"/>
+      <point x="-1768" y="885" type="line"/>
+      <point x="-1823" y="493" type="line"/>
+      <point x="-2077" y="493" type="line"/>
+      <point x="-2077" y="286" type="line"/>
+      <point x="-1850" y="286" type="line"/>
+      <point x="-1888" y="0" type="line"/>
+      <point x="-1626" y="0" type="line"/>
+      <point x="-1587" y="286" type="line"/>
+      <point x="-1140" y="286" type="line"/>
+      <point x="-1178" y="0" type="line"/>
+      <point x="-916" y="0" type="line"/>
+      <point x="-877" y="286" type="line"/>
+      <point x="-430" y="286" type="line"/>
+      <point x="-468" y="0" type="line"/>
+      <point x="-206" y="0" type="line"/>
+      <point x="-167" y="286" type="line"/>
+      <point x="282" y="286" type="line"/>
+      <point x="244" y="0" type="line"/>
+      <point x="506" y="0" type="line"/>
+      <point x="543" y="286" type="line"/>
+      <point x="805" y="286" type="line"/>
+      <point x="805" y="493" type="line"/>
+      <point x="572" y="493" type="line"/>
+      <point x="624" y="885" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1113" y="493" type="line"/>
+      <point x="-1560" y="493" type="line"/>
+      <point x="-1508" y="885" type="line"/>
+      <point x="-1058" y="885" type="line"/>
+    </contour>
+    <contour>
+      <point x="-403" y="493" type="line"/>
+      <point x="-850" y="493" type="line"/>
+      <point x="-798" y="885" type="line"/>
+      <point x="-348" y="885" type="line"/>
+    </contour>
+    <contour>
+      <point x="309" y="493" type="line"/>
+      <point x="-140" y="493" type="line"/>
+      <point x="-88" y="885" type="line"/>
+      <point x="364" y="885" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

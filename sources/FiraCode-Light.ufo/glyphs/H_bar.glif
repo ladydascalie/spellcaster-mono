@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar" format="2">
+  <advance width="1200"/>
+  <unicode hex="0126"/>
+  <outline>
+    <contour>
+      <point x="1019" y="1374" type="line"/>
+      <point x="891" y="1374" type="line"/>
+      <point x="891" y="781" type="line"/>
+      <point x="309" y="781" type="line"/>
+      <point x="309" y="1374" type="line"/>
+      <point x="181" y="1374" type="line"/>
+      <point x="181" y="0" type="line"/>
+      <point x="309" y="0" type="line"/>
+      <point x="309" y="670" type="line"/>
+      <point x="891" y="670" type="line"/>
+      <point x="891" y="0" type="line"/>
+      <point x="1019" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1196" y="1141" type="line"/>
+      <point x="4" y="1141" type="line"/>
+      <point x="4" y="1023" type="line"/>
+      <point x="1196" y="1023" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

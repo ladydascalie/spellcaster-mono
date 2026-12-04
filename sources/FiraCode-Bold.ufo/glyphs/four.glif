@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four" format="2">
+  <advance width="1200"/>
+  <unicode hex="0034"/>
+  <outline>
+    <contour>
+      <point x="474" y="1409" type="line"/>
+      <point x="89" y="497" type="line"/>
+      <point x="89" y="288" type="line"/>
+      <point x="1107" y="288" type="line"/>
+      <point x="1107" y="525" type="line"/>
+      <point x="415" y="525" type="line"/>
+      <point x="743" y="1310" type="line"/>
+    </contour>
+    <contour>
+      <point x="968" y="855" type="line"/>
+      <point x="701" y="855" type="line"/>
+      <point x="661" y="493" type="line"/>
+      <point x="665" y="0" type="line"/>
+      <point x="968" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

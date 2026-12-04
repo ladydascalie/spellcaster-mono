@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftcurlybracketlowerhook" format="2">
+  <advance width="1200"/>
+  <unicode hex="23A9"/>
+  <outline>
+    <contour>
+      <point x="657" y="2280" type="line"/>
+      <point x="543" y="2280" type="line"/>
+      <point x="543" y="27" type="line" smooth="yes"/>
+      <point x="543" y="-213"/>
+      <point x="746" y="-268"/>
+      <point x="928" y="-268" type="curve"/>
+      <point x="928" y="-162" type="line"/>
+      <point x="773" y="-162"/>
+      <point x="657" y="-124"/>
+      <point x="657" y="7" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

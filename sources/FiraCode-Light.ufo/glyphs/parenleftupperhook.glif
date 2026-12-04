@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenleftupperhook" format="2">
+  <advance width="1200"/>
+  <unicode hex="239B"/>
+  <outline>
+    <contour>
+      <point x="657" y="700" type="line"/>
+      <point x="657" y="1146"/>
+      <point x="815" y="1355"/>
+      <point x="1109" y="1600" type="curve"/>
+      <point x="1049" y="1670" type="line"/>
+      <point x="722" y="1407"/>
+      <point x="544" y="1161"/>
+      <point x="544" y="700" type="curve"/>
+      <point x="544" y="-600" type="line"/>
+      <point x="657" y="-600" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

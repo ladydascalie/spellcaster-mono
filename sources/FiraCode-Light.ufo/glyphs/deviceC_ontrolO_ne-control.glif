@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="deviceControlOne-control" format="2">
+  <advance width="1200"/>
+  <unicode hex="2411"/>
+  <anchor x="630.34" y="458.0" name="bottom"/>
+  <anchor x="198.0" y="685.04" name="center"/>
+  <anchor x="642.22" y="911.42" name="top"/>
+  <outline>
+    <component base="D" xScale="0.33" yScale="0.33" yOffset="458"/>
+    <component base="C" xScale="0.33" yScale="0.33" xOffset="400" yOffset="458"/>
+    <component base="one" xScale="0.33" yScale="0.33" xOffset="800" yOffset="458"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>D</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>C</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

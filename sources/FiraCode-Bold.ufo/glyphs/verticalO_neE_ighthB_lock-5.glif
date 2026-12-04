@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="verticalOneEighthBlock-5" format="2">
+  <advance width="1200"/>
+  <unicode hex="1FB73"/>
+  <outline>
+    <contour>
+      <point x="750" y="1800" type="line"/>
+      <point x="600" y="1800" type="line"/>
+      <point x="600" y="-600" type="line"/>
+      <point x="750" y="-600" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Symbol</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2024/01/02 16:08:46</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Geometry</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

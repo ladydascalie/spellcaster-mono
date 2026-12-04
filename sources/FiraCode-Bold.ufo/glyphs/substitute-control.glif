@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="substitute-control" format="2">
+  <advance width="1200"/>
+  <unicode hex="241A"/>
+  <anchor x="998.0" y="458.0" name="bottom"/>
+  <anchor x="998.0" y="911.42" name="top"/>
+  <anchor x="761.68" y="565.58" name="horn"/>
+  <anchor x="673.9" y="458.0" name="ogonek"/>
+  <outline>
+    <component base="S" xScale="0.33" yScale="0.33" yOffset="458"/>
+    <component base="U" xScale="0.33" yScale="0.33" xOffset="400" yOffset="458"/>
+    <component base="B" xScale="0.33" yScale="0.33" xOffset="800" yOffset="458"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>S</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>U</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>B</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etaypogegrammeni" format="2">
+  <advance width="1200"/>
+  <unicode hex="1FC3"/>
+  <anchor x="418" y="-407" name="bottom"/>
+  <anchor x="619" y="1050" name="top"/>
+  <outline>
+    <component base="eta"/>
+    <component base="ypogegrammenicomb" xOffset="-206"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

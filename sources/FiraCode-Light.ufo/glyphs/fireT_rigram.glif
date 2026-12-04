@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fireTrigram" format="2">
+  <advance width="1200"/>
+  <unicode hex="2632"/>
+  <outline>
+    <contour>
+      <point x="1020" y="1048" type="line"/>
+      <point x="180" y="1048" type="line"/>
+      <point x="180" y="934" type="line"/>
+      <point x="1020" y="934" type="line"/>
+    </contour>
+    <contour>
+      <point x="1020" y="313" type="line"/>
+      <point x="180" y="313" type="line"/>
+      <point x="180" y="197" type="line"/>
+      <point x="1020" y="197" type="line"/>
+    </contour>
+    <contour>
+      <point x="500" y="680" type="line"/>
+      <point x="180" y="680" type="line"/>
+      <point x="180" y="565" type="line"/>
+      <point x="500" y="565" type="line"/>
+    </contour>
+    <contour>
+      <point x="1020" y="680" type="line"/>
+      <point x="700" y="680" type="line"/>
+      <point x="700" y="565" type="line"/>
+      <point x="1020" y="565" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/15 16:46:34</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="figuredash" format="2">
+  <advance width="1200"/>
+  <unicode hex="2012"/>
+  <outline>
+    <contour>
+      <point x="64" y="510" type="line"/>
+      <point x="1136" y="510" type="line"/>
+      <point x="1136" y="755" type="line"/>
+      <point x="64" y="755" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

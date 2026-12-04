@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciitilde_greater.liga" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="-673" y="793" type="curve"/>
+      <point x="-901" y="688" type="line"/>
+      <point x="-841" y="512"/>
+      <point x="-657" y="395"/>
+      <point x="-514" y="395" type="curve" smooth="yes"/>
+      <point x="-239" y="395"/>
+      <point x="-227" y="593"/>
+      <point x="-114" y="593" type="curve" smooth="yes"/>
+      <point x="-3" y="593"/>
+      <point x="13" y="383"/>
+      <point x="286" y="383" type="curve" smooth="yes"/>
+      <point x="584" y="383"/>
+      <point x="549" y="557"/>
+      <point x="725" y="541" type="curve"/>
+      <point x="725" y="805" type="line"/>
+      <point x="389" y="834"/>
+      <point x="406" y="640"/>
+      <point x="286" y="640" type="curve" smooth="yes"/>
+      <point x="173" y="640"/>
+      <point x="161" y="839"/>
+      <point x="-114" y="839" type="curve" smooth="yes"/>
+      <point x="-389" y="839"/>
+      <point x="-401" y="640"/>
+      <point x="-514" y="640" type="curve" smooth="yes"/>
+      <point x="-576" y="640"/>
+      <point x="-641" y="714"/>
+    </contour>
+    <component base="_part.arrowhead1" xOffset="53"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>_part.arrowhead1</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Enghe-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="04A4"/>
+  <outline>
+    <contour>
+      <point x="634" y="1374" type="line"/>
+      <point x="959" y="1117" type="line"/>
+      <point x="1198" y="1117" type="line"/>
+      <point x="1237" y="1374" type="line"/>
+    </contour>
+    <contour>
+      <point x="631" y="0" type="line"/>
+      <point x="959" y="0" type="line"/>
+      <point x="959" y="1374" type="line"/>
+      <point x="631" y="1374" type="line"/>
+      <point x="631" y="852" type="line"/>
+      <point x="394" y="852" type="line"/>
+      <point x="394" y="1374" type="line"/>
+      <point x="66" y="1374" type="line"/>
+      <point x="66" y="0" type="line"/>
+      <point x="394" y="0" type="line"/>
+      <point x="394" y="574" type="line"/>
+      <point x="631" y="574" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

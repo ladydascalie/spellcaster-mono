@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omicronpsili" format="2">
+  <advance width="1200"/>
+  <unicode hex="1F48"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="892" y="332" name="horn"/>
+  <anchor x="77" y="1389" name="top"/>
+  <anchor x="217" y="1374" name="topleft"/>
+  <outline>
+    <component base="Omicron"/>
+    <component base="psili" xOffset="-532" yOffset="-183"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>topleft</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>psili</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>Omicrontonos</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

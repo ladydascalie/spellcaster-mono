@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="a" format="2">
+  <advance width="1200"/>
+  <unicode hex="0061"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="1059" y="-30" name="ogonek"/>
+  <anchor x="586" y="1050" name="top"/>
+  <outline>
+    <contour>
+      <point x="1034" y="304" type="curve" smooth="yes"/>
+      <point x="1034" y="714" type="line" smooth="yes"/>
+      <point x="1034" y="955"/>
+      <point x="885" y="1085"/>
+      <point x="570" y="1085" type="curve" smooth="yes"/>
+      <point x="452" y="1085"/>
+      <point x="292" y="1058"/>
+      <point x="156" y="1007" type="curve"/>
+      <point x="229" y="797" type="line"/>
+      <point x="335" y="833"/>
+      <point x="452" y="853"/>
+      <point x="520" y="853" type="curve" smooth="yes"/>
+      <point x="657" y="853"/>
+      <point x="730" y="801"/>
+      <point x="730" y="692" type="curve" smooth="yes"/>
+      <point x="730" y="654" type="line"/>
+      <point x="587" y="654" type="line" smooth="yes"/>
+      <point x="259" y="654"/>
+      <point x="70" y="524"/>
+      <point x="70" y="297" type="curve" smooth="yes"/>
+      <point x="70" y="103"/>
+      <point x="210" y="-34"/>
+      <point x="429" y="-34" type="curve" smooth="yes"/>
+      <point x="560" y="-34"/>
+      <point x="697" y="11"/>
+      <point x="779" y="108" type="curve"/>
+      <point x="828" y="21"/>
+      <point x="914" y="-18"/>
+      <point x="1039" y="-30" type="curve"/>
+      <point x="1104" y="178" type="line"/>
+      <point x="1054" y="196"/>
+      <point x="1034" y="225"/>
+    </contour>
+    <contour>
+      <point x="538" y="192" type="curve" smooth="yes"/>
+      <point x="448" y="192"/>
+      <point x="396" y="239"/>
+      <point x="396" y="319" type="curve" smooth="yes"/>
+      <point x="396" y="421"/>
+      <point x="476" y="475"/>
+      <point x="652" y="475" type="curve" smooth="yes"/>
+      <point x="730" y="475" type="line"/>
+      <point x="730" y="307" type="line"/>
+      <point x="691" y="233"/>
+      <point x="606" y="192"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

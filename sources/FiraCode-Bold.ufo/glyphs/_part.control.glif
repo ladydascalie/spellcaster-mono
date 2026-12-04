@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.control" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="600" y="1381" type="line"/>
+      <point x="24" y="839" type="line"/>
+      <point x="206" y="645" type="line"/>
+      <point x="600" y="1008" type="line"/>
+      <point x="995" y="645" type="line"/>
+      <point x="1177" y="839" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:04:00</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

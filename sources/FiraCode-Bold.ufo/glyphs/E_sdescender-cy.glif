@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Esdescender-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="04AA"/>
+  <anchor x="704" y="0" name="bottom"/>
+  <anchor x="722" y="1374" name="top"/>
+  <outline>
+    <component base="C"/>
+    <component base="descRound-cy" xOffset="108"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

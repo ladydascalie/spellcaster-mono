@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecircumflex" format="2">
+  <advance width="1200"/>
+  <unicode hex="00CA"/>
+  <anchor x="654" y="0" name="bottom"/>
+  <anchor x="957" y="0" name="ogonek"/>
+  <anchor x="643" y="1374" name="top"/>
+  <anchor x="250" y="1374" name="topleft"/>
+  <outline>
+    <component base="E"/>
+    <component base="circumflex.case" xOffset="43"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

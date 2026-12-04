@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caron.case" format="2">
+  <advance width="1200"/>
+  <anchor x="600" y="1374" name="_top"/>
+  <outline>
+    <contour>
+      <point x="849" y="1784" type="line"/>
+      <point x="600" y="1626" type="line"/>
+      <point x="354" y="1784" type="line"/>
+      <point x="290" y="1712" type="line"/>
+      <point x="557" y="1511" type="line"/>
+      <point x="646" y="1511" type="line"/>
+      <point x="911" y="1712" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:02:26</string>
+    </dict>
+  </lib>
+</glyph>

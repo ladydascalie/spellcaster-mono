@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zhedescender-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="0497"/>
+  <outline>
+    <contour>
+      <point x="493" y="0" type="line"/>
+      <point x="707" y="0" type="line"/>
+      <point x="707" y="459" type="line"/>
+      <point x="759" y="459" type="line"/>
+      <point x="916" y="0" type="line"/>
+      <point x="1193" y="0" type="line"/>
+      <point x="969" y="564" type="line"/>
+      <point x="1185" y="1050" type="line"/>
+      <point x="917" y="1050" type="line"/>
+      <point x="763" y="633" type="line"/>
+      <point x="707" y="633" type="line"/>
+      <point x="707" y="1050" type="line"/>
+      <point x="493" y="1050" type="line"/>
+      <point x="493" y="633" type="line"/>
+      <point x="437" y="633" type="line"/>
+      <point x="291" y="1050" type="line"/>
+      <point x="15" y="1050" type="line"/>
+      <point x="233" y="564" type="line"/>
+      <point x="9" y="0" type="line"/>
+      <point x="292" y="0" type="line"/>
+      <point x="441" y="459" type="line"/>
+      <point x="493" y="459" type="line"/>
+    </contour>
+    <contour>
+      <point x="1233" y="233" type="line"/>
+      <point x="873" y="233" type="line"/>
+      <point x="916" y="0" type="line"/>
+      <point x="996" y="0" type="line"/>
+      <point x="1035" y="-346" type="line"/>
+      <point x="1233" y="-346" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

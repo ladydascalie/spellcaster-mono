@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Io-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="0401"/>
+  <anchor x="640" y="0" name="bottom"/>
+  <anchor x="954" y="0" name="ogonek"/>
+  <anchor x="640" y="1374" name="top"/>
+  <anchor x="166" y="1374" name="topleft"/>
+  <outline>
+    <component base="E"/>
+    <component base="dieresis.case" xOffset="30" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

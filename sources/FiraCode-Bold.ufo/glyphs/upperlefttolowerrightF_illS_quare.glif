@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upperlefttolowerrightFillSquare" format="2">
+  <advance width="1200"/>
+  <unicode hex="25A7"/>
+  <outline>
+    <contour>
+      <point x="1140" y="1080" type="line"/>
+      <point x="60" y="1080" type="line"/>
+      <point x="60" y="0" type="line"/>
+      <point x="1140" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="980" y="920" type="line"/>
+      <point x="980" y="160" type="line"/>
+      <point x="220" y="160" type="line"/>
+      <point x="220" y="920" type="line"/>
+    </contour>
+    <contour>
+      <point x="1066" y="183" type="line"/>
+      <point x="243" y="1005" type="line"/>
+      <point x="136" y="897" type="line"/>
+      <point x="958" y="75" type="line"/>
+    </contour>
+    <contour>
+      <point x="791" y="28" type="line"/>
+      <point x="88" y="730" type="line"/>
+      <point x="88" y="516" type="line"/>
+      <point x="575" y="28" type="line"/>
+    </contour>
+    <contour>
+      <point x="1113" y="565" type="line"/>
+      <point x="626" y="1052" type="line"/>
+      <point x="410" y="1052" type="line"/>
+      <point x="1113" y="350" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/15 16:46:34</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

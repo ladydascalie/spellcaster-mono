@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ccaron" format="2">
+  <advance width="1200"/>
+  <unicode hex="010C"/>
+  <anchor x="704" y="0" name="bottom"/>
+  <anchor x="722" y="1374" name="top"/>
+  <outline>
+    <component base="C"/>
+    <component base="caron.case" xOffset="122" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

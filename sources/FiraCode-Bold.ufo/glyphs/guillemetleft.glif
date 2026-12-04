@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemetleft" format="2">
+  <advance width="1200"/>
+  <unicode hex="00AB"/>
+  <outline>
+    <contour>
+      <point x="626" y="147" type="line"/>
+      <point x="395" y="569" type="line"/>
+      <point x="626" y="989" type="line"/>
+      <point x="444" y="1104" type="line"/>
+      <point x="104" y="668" type="line"/>
+      <point x="104" y="468" type="line"/>
+      <point x="444" y="32" type="line"/>
+    </contour>
+    <contour>
+      <point x="1096" y="147" type="line"/>
+      <point x="865" y="569" type="line"/>
+      <point x="1096" y="989" type="line"/>
+      <point x="914" y="1104" type="line"/>
+      <point x="572" y="668" type="line"/>
+      <point x="572" y="468" type="line"/>
+      <point x="914" y="32" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

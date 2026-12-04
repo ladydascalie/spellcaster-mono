@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kahook-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="04C3"/>
+  <anchor x="600" y="-440" name="bottom"/>
+  <anchor x="600" y="1374" name="top"/>
+  <outline>
+    <contour>
+      <point x="104" y="0" type="line"/>
+      <point x="432" y="0" type="line"/>
+      <point x="432" y="577" type="line"/>
+      <point x="731" y="577" type="line"/>
+      <point x="800" y="704" type="line"/>
+      <point x="1177" y="1374" type="line"/>
+      <point x="859" y="1374" type="line"/>
+      <point x="561" y="815" type="line"/>
+      <point x="432" y="815" type="line"/>
+      <point x="432" y="1374" type="line"/>
+      <point x="104" y="1374" type="line"/>
+    </contour>
+    <contour>
+      <point x="808" y="0" type="line"/>
+      <point x="1136" y="0" type="line"/>
+      <point x="1136" y="402" type="line" smooth="yes"/>
+      <point x="1136" y="696"/>
+      <point x="998" y="815"/>
+      <point x="721" y="815" type="curve"/>
+      <point x="647" y="577" type="line"/>
+      <point x="761" y="577"/>
+      <point x="808" y="519"/>
+      <point x="808" y="398" type="curve" smooth="yes"/>
+    </contour>
+    <component base="hookHELPER.case" xOffset="346"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>hookHELPER.case</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegavariaypogegrammeni" format="2">
+  <advance width="1200"/>
+  <unicode hex="1FF2"/>
+  <anchor x="752" y="-407" name="bottom"/>
+  <anchor x="602" y="1658" name="top"/>
+  <outline>
+    <component base="omega"/>
+    <component base="varia" yOffset="-12"/>
+    <component base="ypogegrammenicomb" xOffset="128"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

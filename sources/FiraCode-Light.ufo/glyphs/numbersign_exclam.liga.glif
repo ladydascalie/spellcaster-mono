@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign_exclam.liga" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="581" y="463" type="line"/>
+      <point x="703" y="1374" type="line"/>
+      <point x="555" y="1374" type="line"/>
+      <point x="434" y="463" type="line"/>
+    </contour>
+    <contour>
+      <point x="538" y="0" type="line"/>
+      <point x="576" y="248" type="line"/>
+      <point x="388" y="248" type="line"/>
+      <point x="350" y="0" type="line"/>
+    </contour>
+    <component base="numbersign" xOffset="-1000"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>numbersign</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="null-control" format="2">
+  <advance width="1200"/>
+  <unicode hex="2400"/>
+  <anchor x="1009.55" y="458.0" name="bottom"/>
+  <anchor x="915.5" y="911.42" name="top"/>
+  <anchor x="761.68" y="565.58" name="horn"/>
+  <anchor x="673.9" y="458.0" name="ogonek"/>
+  <anchor x="1107.56" y="710.12" name="center"/>
+  <anchor x="1002.62" y="911.42" name="topright"/>
+  <outline>
+    <component base="N" xScale="0.33" yScale="0.33" yOffset="458"/>
+    <component base="U" xScale="0.33" yScale="0.33" xOffset="400" yOffset="458"/>
+    <component base="L" xScale="0.33" yScale="0.33" xOffset="800" yOffset="458"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>N</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>U</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>L</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

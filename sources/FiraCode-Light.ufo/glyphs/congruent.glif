@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="congruent" format="2">
+  <advance width="1200"/>
+  <unicode hex="2245"/>
+  <outline>
+    <contour>
+      <point x="970" y="681" type="line"/>
+      <point x="230" y="681" type="line"/>
+      <point x="230" y="565" type="line"/>
+      <point x="970" y="565" type="line"/>
+    </contour>
+    <contour>
+      <point x="970" y="313" type="line"/>
+      <point x="230" y="313" type="line"/>
+      <point x="230" y="197" type="line"/>
+      <point x="970" y="197" type="line"/>
+    </contour>
+    <component base="_part.tilde" yOffset="410"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2022/05/22 20:54:11</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

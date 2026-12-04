@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six" format="2">
+  <advance width="1200"/>
+  <unicode hex="0036"/>
+  <outline>
+    <contour>
+      <point x="701" y="1409" type="curve"/>
+      <point x="327" y="1409"/>
+      <point x="100" y="1084"/>
+      <point x="100" y="621" type="curve" smooth="yes"/>
+      <point x="100" y="267"/>
+      <point x="249" y="-34"/>
+      <point x="616" y="-34" type="curve" smooth="yes"/>
+      <point x="918" y="-34"/>
+      <point x="1108" y="190"/>
+      <point x="1108" y="466" type="curve" smooth="yes"/>
+      <point x="1108" y="758"/>
+      <point x="936" y="922"/>
+      <point x="720" y="922" type="curve"/>
+      <point x="611" y="922"/>
+      <point x="491" y="875"/>
+      <point x="405" y="772" type="curve"/>
+      <point x="407" y="573" type="line"/>
+      <point x="468" y="656"/>
+      <point x="554" y="704"/>
+      <point x="638" y="704" type="curve"/>
+      <point x="735" y="704"/>
+      <point x="792" y="634"/>
+      <point x="792" y="448" type="curve" smooth="yes"/>
+      <point x="792" y="307"/>
+      <point x="739" y="192"/>
+      <point x="620" y="192" type="curve" smooth="yes"/>
+      <point x="470" y="192"/>
+      <point x="427" y="345"/>
+      <point x="429" y="654" type="curve"/>
+      <point x="427" y="751" type="line"/>
+      <point x="431" y="1031"/>
+      <point x="547" y="1184"/>
+      <point x="707" y="1184" type="curve"/>
+      <point x="765" y="1184"/>
+      <point x="828" y="1166"/>
+      <point x="882" y="1129" type="curve"/>
+      <point x="1002" y="1321" type="line"/>
+      <point x="924" y="1374"/>
+      <point x="823" y="1409"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

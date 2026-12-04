@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tetse-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="04B5"/>
+  <anchor x="600" y="-439" name="bottom"/>
+  <anchor x="600" y="1050" name="top"/>
+  <outline>
+    <contour>
+      <point x="649" y="1050" type="line"/>
+      <point x="0" y="1050" type="line"/>
+      <point x="0" y="847" type="line"/>
+      <point x="170" y="847" type="line"/>
+      <point x="467" y="847" type="line"/>
+      <point x="600" y="847" type="line"/>
+    </contour>
+    <contour>
+      <point x="719" y="1050" type="line"/>
+      <point x="719" y="233" type="line"/>
+      <point x="467" y="233" type="line"/>
+      <point x="467" y="1050" type="line"/>
+      <point x="172" y="1050" type="line"/>
+      <point x="172" y="0" type="line"/>
+      <point x="1013" y="0" type="line"/>
+      <point x="1013" y="1050" type="line"/>
+    </contour>
+    <contour>
+      <point x="1133" y="233" type="line"/>
+      <point x="765" y="233" type="line"/>
+      <point x="788" y="0" type="line"/>
+      <point x="868" y="0" type="line"/>
+      <point x="908" y="-346" type="line"/>
+      <point x="1133" y="-346" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

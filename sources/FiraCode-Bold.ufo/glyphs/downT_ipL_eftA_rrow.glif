@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="downTipLeftArrow" format="2">
+  <advance width="1200"/>
+  <unicode hex="21B2"/>
+  <outline>
+    <contour>
+      <point x="314" y="495" type="line"/>
+      <point x="314" y="224" type="line"/>
+      <point x="1097" y="224" type="line"/>
+      <point x="1097" y="1374" type="line"/>
+      <point x="770" y="1374" type="line"/>
+      <point x="770" y="494" type="line"/>
+    </contour>
+    <contour>
+      <point x="578" y="778" type="line"/>
+      <point x="58" y="359" type="line"/>
+      <point x="578" y="-60" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/07 15:56:08</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

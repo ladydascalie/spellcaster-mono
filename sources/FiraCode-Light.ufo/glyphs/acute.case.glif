@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acute.case" format="2">
+  <advance width="1200"/>
+  <anchor x="590" y="1374" name="_top"/>
+  <outline>
+    <contour>
+      <point x="757" y="1784" type="line"/>
+      <point x="371" y="1583" type="line"/>
+      <point x="407" y="1514" type="line"/>
+      <point x="820" y="1667" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:02:26</string>
+    </dict>
+  </lib>
+</glyph>

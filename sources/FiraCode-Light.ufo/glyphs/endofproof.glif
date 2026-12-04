@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endofproof" format="2">
+  <advance width="1200"/>
+  <unicode hex="220E"/>
+  <outline>
+    <contour>
+      <point x="300" y="1050" type="line"/>
+      <point x="300" y="0" type="line"/>
+      <point x="900" y="0" type="line"/>
+      <point x="900" y="1050" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/10/11 20:48:59</string>
+    </dict>
+  </lib>
+</glyph>

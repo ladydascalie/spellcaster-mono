@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AE" format="2">
+  <advance width="1200"/>
+  <unicode hex="00C6"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="701" y="1374" name="top"/>
+  <outline>
+    <contour>
+      <point x="627" y="302" type="line"/>
+      <point x="676" y="0" type="line"/>
+      <point x="1206" y="0" type="line"/>
+      <point x="1206" y="222" type="line"/>
+      <point x="909" y="222" type="line"/>
+      <point x="838" y="585" type="line"/>
+      <point x="1112" y="585" type="line"/>
+      <point x="1112" y="807" type="line"/>
+      <point x="798" y="807" type="line"/>
+      <point x="732" y="1153" type="line"/>
+      <point x="1096" y="1153" type="line"/>
+      <point x="1130" y="1374" type="line"/>
+      <point x="325" y="1374" type="line"/>
+      <point x="-24" y="0" type="line"/>
+      <point x="290" y="0" type="line"/>
+      <point x="345" y="302" type="line"/>
+    </contour>
+    <contour>
+      <point x="382" y="525" type="line"/>
+      <point x="490" y="1155" type="line"/>
+      <point x="593" y="525" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

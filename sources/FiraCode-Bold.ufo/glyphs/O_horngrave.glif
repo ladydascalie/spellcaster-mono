@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohorngrave" format="2">
+  <advance width="1200"/>
+  <unicode hex="1EDC"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="908" y="326" name="horn"/>
+  <anchor x="600" y="1374" name="top"/>
+  <anchor x="189" y="1374" name="topleft"/>
+  <outline>
+    <component base="O"/>
+    <component base="horncomb" xOffset="308" yOffset="326"/>
+    <component base="grave.case" xOffset="-10" yOffset="-12"/>
+  </outline>
+</glyph>

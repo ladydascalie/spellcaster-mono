@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscore_bar_underscore.rem" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="-2000" y="-369" type="line"/>
+      <point x="800" y="-369" type="line"/>
+      <point x="800" y="-121" type="line"/>
+      <point x="-2000" y="-121" type="line"/>
+    </contour>
+    <contour>
+      <point x="-454" y="1442" type="line"/>
+      <point x="-748" y="1442" type="line"/>
+      <point x="-748" y="-209" type="line"/>
+      <point x="-454" y="-209" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

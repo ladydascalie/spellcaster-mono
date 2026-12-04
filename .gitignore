@@ -1,0 +1,7 @@
+.venv/
+upstream/
+work/
+build/
+ref/*.ttf
+__pycache__/
+preview/*.html

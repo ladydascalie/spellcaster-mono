@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="K" format="2">
+  <advance width="1200"/>
+  <unicode hex="004B"/>
+  <anchor x="601" y="0" name="bottom"/>
+  <anchor x="601" y="1374" name="top"/>
+  <outline>
+    <contour>
+      <point x="446" y="0" type="line"/>
+      <point x="446" y="1374" type="line"/>
+      <point x="118" y="1374" type="line"/>
+      <point x="118" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="456" y="734" type="line"/>
+      <point x="837" y="0" type="line"/>
+      <point x="1217" y="0" type="line"/>
+      <point x="787" y="758" type="line"/>
+      <point x="1179" y="1374" type="line"/>
+      <point x="835" y="1374" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

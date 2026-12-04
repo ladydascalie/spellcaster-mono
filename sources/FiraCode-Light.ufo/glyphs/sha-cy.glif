@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sha-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="0448"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="1095" y="0" name="bottomright"/>
+  <anchor x="600" y="1050" name="top"/>
+  <outline>
+    <contour>
+      <point x="1089" y="1050" type="line"/>
+      <point x="964" y="1050" type="line"/>
+      <point x="964" y="112" type="line"/>
+      <point x="666" y="112" type="line"/>
+      <point x="666" y="1050" type="line"/>
+      <point x="534" y="1050" type="line"/>
+      <point x="534" y="112" type="line"/>
+      <point x="236" y="112" type="line"/>
+      <point x="236" y="1050" type="line"/>
+      <point x="111" y="1050" type="line"/>
+      <point x="111" y="0" type="line"/>
+      <point x="1089" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

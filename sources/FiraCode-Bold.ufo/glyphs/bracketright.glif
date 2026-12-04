@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bracketright" format="2">
+  <advance width="1200"/>
+  <unicode hex="005D"/>
+  <outline>
+    <contour>
+      <point x="888" y="1632" type="line"/>
+      <point x="272" y="1632" type="line"/>
+      <point x="272" y="1396" type="line"/>
+      <point x="590" y="1396" type="line"/>
+      <point x="590" y="-8" type="line"/>
+      <point x="272" y="-8" type="line"/>
+      <point x="272" y="-244" type="line"/>
+      <point x="888" y="-244" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

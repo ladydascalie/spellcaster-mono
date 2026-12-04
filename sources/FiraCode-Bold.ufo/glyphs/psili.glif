@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="psili" format="2">
+  <advance width="1200"/>
+  <unicode hex="1FBF"/>
+  <anchor x="532" y="1062" name="_top"/>
+  <anchor x="822" y="1644" name="_topleft"/>
+  <anchor x="600" y="1674" name="top"/>
+  <outline>
+    <component base="commaaccent" yOffset="1808"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>commaaccent</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2021/11/05 21:55:24</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="O-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="041E"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="908" y="326" name="horn"/>
+  <anchor x="600" y="1374" name="top"/>
+  <anchor x="189" y="1374" name="topleft"/>
+  <outline>
+    <component base="O"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

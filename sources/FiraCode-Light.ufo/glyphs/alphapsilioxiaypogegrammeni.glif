@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphapsilioxiaypogegrammeni" format="2">
+  <advance width="1200"/>
+  <unicode hex="1F84"/>
+  <anchor x="734" y="-368" name="bottom"/>
+  <anchor x="537" y="1583" name="top"/>
+  <outline>
+    <component base="alpha"/>
+    <component base="psilioxia" xOffset="20"/>
+    <component base="ypogegrammenicomb" xOffset="116"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

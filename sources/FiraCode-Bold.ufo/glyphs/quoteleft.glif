@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quoteleft" format="2">
+  <advance width="1200"/>
+  <unicode hex="2018"/>
+  <outline>
+    <contour>
+      <point x="783" y="1063" type="curve" smooth="yes"/>
+      <point x="783" y="1130"/>
+      <point x="753" y="1180"/>
+      <point x="705" y="1214" type="curve"/>
+      <point x="791" y="1564" type="line"/>
+      <point x="613" y="1564" type="line"/>
+      <point x="469" y="1270" type="line" smooth="yes"/>
+      <point x="423" y="1176"/>
+      <point x="407" y="1120"/>
+      <point x="407" y="1063" type="curve" smooth="yes"/>
+      <point x="407" y="961"/>
+      <point x="486" y="883"/>
+      <point x="594" y="883" type="curve" smooth="yes"/>
+      <point x="701" y="883"/>
+      <point x="783" y="961"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

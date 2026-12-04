@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ninesuperior" format="2">
+  <advance width="1200"/>
+  <unicode hex="2079"/>
+  <outline>
+    <component base="nine.dnom" yOffset="630"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:59:17</string>
+    </dict>
+  </lib>
+</glyph>

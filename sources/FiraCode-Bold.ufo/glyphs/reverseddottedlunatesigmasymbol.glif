@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="reverseddottedlunatesigmasymbol" format="2">
+  <advance width="1200"/>
+  <unicode hex="037D"/>
+  <anchor x="459" y="524" name="center"/>
+  <outline>
+    <component base="reversedlunatesigmasymbol"/>
+    <component base="dotaccentcomb" xScale="0.8758" yScale="0.8758" xOffset="-68" yOffset="-671"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

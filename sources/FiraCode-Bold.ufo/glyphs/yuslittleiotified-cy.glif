@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yuslittleiotified-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="0469"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="600" y="1050" name="top"/>
+  <outline>
+    <contour>
+      <point x="678" y="0" type="line"/>
+      <point x="867" y="0" type="line"/>
+      <point x="867" y="372" type="line"/>
+      <point x="678" y="372" type="line"/>
+    </contour>
+    <contour>
+      <point x="28" y="0" type="line"/>
+      <point x="274" y="0" type="line"/>
+      <point x="274" y="352" type="line"/>
+      <point x="966" y="352" type="line"/>
+      <point x="966" y="540" type="line"/>
+      <point x="274" y="540" type="line"/>
+      <point x="274" y="1050" type="line"/>
+      <point x="28" y="1050" type="line"/>
+    </contour>
+    <contour>
+      <point x="311" y="0" type="line"/>
+      <point x="543" y="0" type="line"/>
+      <point x="774" y="910" type="line"/>
+      <point x="1014" y="0" type="line"/>
+      <point x="1244" y="0" type="line"/>
+      <point x="942" y="1050" type="line"/>
+      <point x="604" y="1050" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="theredoesnotexist" format="2">
+  <advance width="1200"/>
+  <unicode hex="2204"/>
+  <anchor x="546" y="0" name="bottom"/>
+  <anchor x="243" y="0" name="ogonek"/>
+  <anchor x="557" y="1374" name="top"/>
+  <anchor x="950" y="1374" name="topright"/>
+  <outline>
+    <contour>
+      <point x="426.458" y="-254.693" type="line"/>
+      <point x="799.632" y="1671.525" type="line"/>
+      <point x="688.873" y="1694.647" type="line"/>
+      <point x="315.321" y="-237.885" type="line"/>
+    </contour>
+    <component base="existential"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

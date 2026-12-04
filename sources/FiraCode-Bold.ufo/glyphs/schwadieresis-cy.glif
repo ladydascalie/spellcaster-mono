@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwadieresis-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="04DB"/>
+  <anchor x="621" y="1423" name="top"/>
+  <outline>
+    <component base="schwa-cy"/>
+    <component base="dieresis" xOffset="21" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

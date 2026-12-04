@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign_braceleft.liga.cv29" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="-98" y="885" type="line"/>
+      <point x="627" y="885" type="line"/>
+      <point x="627" y="1094" type="line"/>
+      <point x="-70" y="1094" type="line"/>
+      <point x="-32" y="1374" type="line"/>
+      <point x="-293" y="1374" type="line"/>
+      <point x="-331" y="1094" type="line"/>
+      <point x="-522" y="1094" type="line"/>
+      <point x="-483" y="1374" type="line"/>
+      <point x="-746" y="1374" type="line"/>
+      <point x="-782" y="1094" type="line"/>
+      <point x="-935" y="1094" type="line"/>
+      <point x="-935" y="885" type="line"/>
+      <point x="-810" y="885" type="line"/>
+      <point x="-862" y="493" type="line"/>
+      <point x="-1009" y="493" type="line"/>
+      <point x="-1009" y="286" type="line"/>
+      <point x="-890" y="286" type="line"/>
+      <point x="-926" y="0" type="line"/>
+      <point x="-665" y="0" type="line"/>
+      <point x="-627" y="286" type="line"/>
+      <point x="-437" y="286" type="line"/>
+      <point x="-475" y="0" type="line"/>
+      <point x="-214" y="0" type="line"/>
+      <point x="-176" y="286" type="line"/>
+      <point x="627" y="286" type="line"/>
+      <point x="627" y="493" type="line"/>
+      <point x="-148" y="493" type="line"/>
+    </contour>
+    <contour>
+      <point x="-601" y="493" type="line"/>
+      <point x="-549" y="885" type="line"/>
+      <point x="-359" y="885" type="line"/>
+      <point x="-411" y="493" type="line"/>
+    </contour>
+    <component base="braceleft.cv29"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asterisk.rem" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="735" y="1053" type="line"/>
+      <point x="463" y="1053" type="line"/>
+      <point x="507" y="755" type="line"/>
+      <point x="234" y="882" type="line"/>
+      <point x="155" y="633" type="line"/>
+      <point x="450" y="581" type="line"/>
+      <point x="242" y="361" type="line"/>
+      <point x="459" y="203" type="line"/>
+      <point x="598" y="470" type="line"/>
+      <point x="743" y="205" type="line"/>
+      <point x="961" y="363" type="line"/>
+      <point x="748" y="579" type="line"/>
+      <point x="1045" y="633" type="line"/>
+      <point x="964" y="882" type="line"/>
+      <point x="691" y="753" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

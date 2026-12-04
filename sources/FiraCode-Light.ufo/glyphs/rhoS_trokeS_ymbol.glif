@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhoStrokeSymbol" format="2">
+  <advance width="1200"/>
+  <unicode hex="03FC"/>
+  <anchor x="669" y="-386" name="bottom"/>
+  <anchor x="679" y="1050" name="top"/>
+  <outline>
+    <contour>
+      <point x="98" y="-139" type="line"/>
+      <point x="98" y="-257" type="line"/>
+      <point x="272" y="-257" type="line"/>
+      <point x="731" y="-257" type="line"/>
+      <point x="731" y="-139" type="line"/>
+    </contour>
+    <component base="rho" xOffset="69"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>rho</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

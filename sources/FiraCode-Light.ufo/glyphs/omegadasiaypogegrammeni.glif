@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegadasiaypogegrammeni" format="2">
+  <advance width="1200"/>
+  <unicode hex="1FA1"/>
+  <anchor x="746" y="-368" name="bottom"/>
+  <anchor x="525" y="1572" name="top"/>
+  <outline>
+    <component base="omega"/>
+    <component base="dasia" xOffset="-70"/>
+    <component base="ypogegrammenicomb" xOffset="128"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

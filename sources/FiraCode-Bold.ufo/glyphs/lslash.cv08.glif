@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash.cv08" format="2">
+  <advance width="1200"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="1136" y="757" name="center"/>
+  <anchor x="600" y="757" name="middle"/>
+  <anchor x="576" y="1467" name="top"/>
+  <anchor x="818" y="1467" name="topright"/>
+  <outline>
+    <component base="l.cv08"/>
+    <component base="slashaccent" xOffset="64" yOffset="-9"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

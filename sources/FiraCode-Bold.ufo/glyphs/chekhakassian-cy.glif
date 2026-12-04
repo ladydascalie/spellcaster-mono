@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chekhakassian-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="04CC"/>
+  <anchor x="719" y="0" name="_bottom"/>
+  <anchor x="600" y="-439" name="bottom"/>
+  <anchor x="600" y="1050" name="top"/>
+  <outline>
+    <contour>
+      <point x="1052" y="1050" type="line"/>
+      <point x="736" y="1050" type="line"/>
+      <point x="736" y="652" type="line"/>
+      <point x="689" y="613"/>
+      <point x="617" y="585"/>
+      <point x="547" y="585" type="curve" smooth="yes"/>
+      <point x="466" y="585"/>
+      <point x="412" y="619"/>
+      <point x="412" y="718" type="curve" smooth="yes"/>
+      <point x="412" y="1050" type="line"/>
+      <point x="96" y="1050" type="line"/>
+      <point x="96" y="678" type="line" smooth="yes"/>
+      <point x="96" y="478"/>
+      <point x="214" y="352"/>
+      <point x="431" y="352" type="curve" smooth="yes"/>
+      <point x="556" y="352"/>
+      <point x="661" y="389"/>
+      <point x="736" y="449" type="curve"/>
+      <point x="736" y="0" type="line"/>
+      <point x="1052" y="0" type="line"/>
+    </contour>
+    <component base="descStraight-cy" xScale="-1" xOffset="1346"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>descStraight-cy</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

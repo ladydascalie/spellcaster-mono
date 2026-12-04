@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftsquarebracketlowercorner" format="2">
+  <advance width="1200"/>
+  <unicode hex="23A3"/>
+  <outline>
+    <contour>
+      <point x="543" y="-226" type="line"/>
+      <point x="1008" y="-226" type="line"/>
+      <point x="1008" y="-111" type="line"/>
+      <point x="657" y="-111" type="line"/>
+      <point x="657" y="2280" type="line"/>
+      <point x="543" y="2280" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

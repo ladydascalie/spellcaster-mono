@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="carriagereturn" format="2">
+  <advance width="1200"/>
+  <unicode hex="21B5"/>
+  <outline>
+    <component base="downTipLeftArrow"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026/03/09 18:10:46</string>
+    </dict>
+  </lib>
+</glyph>

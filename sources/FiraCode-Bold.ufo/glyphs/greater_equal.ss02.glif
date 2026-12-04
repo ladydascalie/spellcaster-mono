@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greater_equal.ss02" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="-603" y="350" type="line"/>
+      <point x="-502" y="121" type="line"/>
+      <point x="605" y="609" type="line"/>
+      <point x="502" y="832" type="line"/>
+    </contour>
+    <contour>
+      <point x="-603" y="1093" type="line"/>
+      <point x="502" y="612" type="line"/>
+      <point x="605" y="609" type="line"/>
+      <point x="605" y="834" type="line"/>
+      <point x="-502" y="1322" type="line"/>
+    </contour>
+    <contour>
+      <point x="605" y="10" type="line"/>
+      <point x="-585" y="10" type="line"/>
+      <point x="-585" y="-229" type="line"/>
+      <point x="605" y="-229" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

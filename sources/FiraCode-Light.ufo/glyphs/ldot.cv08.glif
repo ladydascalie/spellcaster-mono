@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldot.cv08" format="2">
+  <advance width="1200"/>
+  <anchor x="800" y="0" name="bottom"/>
+  <anchor x="1116" y="766" name="center"/>
+  <anchor x="600" y="766" name="middle"/>
+  <anchor x="611" y="1475" name="top"/>
+  <anchor x="751" y="1475" name="topright"/>
+  <outline>
+    <component base="l.cv08"/>
+    <component base="dotaccent" xOffset="519" yOffset="-662"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar_underscore_middle.seq.cv30" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="-20" y="-369" type="line"/>
+      <point x="1220" y="-369" type="line"/>
+      <point x="1220" y="-121" type="line"/>
+      <point x="-20" y="-121" type="line"/>
+    </contour>
+    <contour>
+      <point x="452" y="1784" type="line"/>
+      <point x="452" y="-209" type="line"/>
+      <point x="746" y="-209" type="line"/>
+      <point x="746" y="1784" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

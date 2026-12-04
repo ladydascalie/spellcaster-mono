@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upQuadrupleArrow" format="2">
+  <advance width="1200"/>
+  <unicode hex="27F0"/>
+  <outline>
+    <contour>
+      <point x="600" y="1321" type="line"/>
+      <point x="-22" y="774" type="line"/>
+      <point x="55" y="685" type="line"/>
+      <point x="600" y="1181" type="line"/>
+      <point x="1145" y="685" type="line"/>
+      <point x="1222" y="774" type="line"/>
+    </contour>
+    <contour>
+      <point x="166" y="927" type="line"/>
+      <point x="166" y="0" type="line"/>
+      <point x="290" y="0" type="line"/>
+      <point x="290" y="927" type="line"/>
+    </contour>
+    <contour>
+      <point x="414" y="1145" type="line"/>
+      <point x="414" y="0" type="line"/>
+      <point x="538" y="0" type="line"/>
+      <point x="538" y="1145" type="line"/>
+    </contour>
+    <contour>
+      <point x="662" y="1145" type="line"/>
+      <point x="662" y="0" type="line"/>
+      <point x="786" y="0" type="line"/>
+      <point x="786" y="1145" type="line"/>
+    </contour>
+    <contour>
+      <point x="910" y="927" type="line"/>
+      <point x="910" y="0" type="line"/>
+      <point x="1034" y="0" type="line"/>
+      <point x="1034" y="927" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohornhookabove" format="2">
+  <advance width="1200"/>
+  <unicode hex="1EDE"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="892" y="332" name="horn"/>
+  <anchor x="600" y="1374" name="top"/>
+  <anchor x="217" y="1374" name="topleft"/>
+  <outline>
+    <component base="O"/>
+    <component base="horncomb" xOffset="292" yOffset="332"/>
+    <component base="hookabovecomb.case"/>
+  </outline>
+</glyph>

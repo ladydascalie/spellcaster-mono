@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniEE07" format="2">
+  <advance width="1200"/>
+  <unicode hex="EE07"/>
+  <outline>
+    <contour>
+      <point x="600" y="1336" type="curve"/>
+      <point x="600" y="1124" type="line"/>
+      <point x="842" y="1124"/>
+      <point x="1038" y="928"/>
+      <point x="1038" y="686" type="curve" smooth="yes"/>
+      <point x="1038" y="607"/>
+      <point x="1017" y="532"/>
+      <point x="980" y="468" type="curve"/>
+      <point x="1164" y="362" type="line"/>
+      <point x="1219" y="457"/>
+      <point x="1250" y="568"/>
+      <point x="1250" y="686" type="curve" smooth="yes"/>
+      <point x="1250" y="1045"/>
+      <point x="959" y="1336"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2022/05/22 20:54:11</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

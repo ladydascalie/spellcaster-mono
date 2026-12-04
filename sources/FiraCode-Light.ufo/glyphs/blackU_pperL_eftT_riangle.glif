@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="blackUpperLeftTriangle" format="2">
+  <advance width="1200"/>
+  <unicode hex="25E4"/>
+  <outline>
+    <contour>
+      <point x="1140" y="1080" type="line"/>
+      <point x="60" y="1080" type="line"/>
+      <point x="60" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:01:33</string>
+    </dict>
+  </lib>
+</glyph>

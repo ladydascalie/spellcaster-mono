@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kappaSymbol" format="2">
+  <advance width="1200"/>
+  <unicode hex="03F0"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="600" y="1050" name="top"/>
+  <outline>
+    <contour>
+      <point x="363" y="-26" type="line"/>
+      <point x="828" y="706" type="line"/>
+      <point x="1025" y="1003" type="line"/>
+      <point x="837" y="1077" type="line"/>
+      <point x="373" y="346" type="line"/>
+      <point x="177" y="44" type="line"/>
+    </contour>
+    <contour>
+      <point x="1020" y="-34" type="curve"/>
+      <point x="1111" y="194" type="line"/>
+      <point x="1047" y="226"/>
+      <point x="1025" y="262"/>
+      <point x="1025" y="356" type="curve" smooth="yes"/>
+      <point x="1025" y="1003" type="line"/>
+      <point x="828" y="706" type="line"/>
+      <point x="789" y="578"/>
+      <point x="734" y="395"/>
+      <point x="734" y="273" type="curve" smooth="yes"/>
+      <point x="734" y="103"/>
+      <point x="845" y="1"/>
+    </contour>
+    <contour>
+      <point x="182" y="1085" type="curve"/>
+      <point x="91" y="858" type="line"/>
+      <point x="154" y="827"/>
+      <point x="177" y="790"/>
+      <point x="177" y="696" type="curve" smooth="yes"/>
+      <point x="177" y="44" type="line"/>
+      <point x="373" y="346" type="line"/>
+      <point x="413" y="474"/>
+      <point x="468" y="657"/>
+      <point x="468" y="779" type="curve" smooth="yes"/>
+      <point x="468" y="949"/>
+      <point x="357" y="1050"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

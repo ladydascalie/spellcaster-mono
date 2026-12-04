@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dasiaoxia" format="2">
+  <advance width="1200"/>
+  <unicode hex="1FDE"/>
+  <anchor x="570" y="1050" name="_top"/>
+  <anchor x="846" y="1565" name="_topleft"/>
+  <anchor x="273" y="1572" name="top"/>
+  <outline>
+    <contour>
+      <point x="701" y="1559" type="line"/>
+      <point x="602" y="1174" type="line"/>
+      <point x="697" y="1145" type="line"/>
+      <point x="822" y="1529" type="line"/>
+    </contour>
+    <component base="dasia" xOffset="-152" yOffset="-16"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>dasia</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:02:26</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

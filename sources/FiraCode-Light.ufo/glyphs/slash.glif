@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slash" format="2">
+  <advance width="1200"/>
+  <unicode hex="002F"/>
+  <outline>
+    <contour>
+      <point x="222" y="-201" type="line"/>
+      <point x="1081" y="1563" type="line"/>
+      <point x="980" y="1614" type="line"/>
+      <point x="119" y="-156" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

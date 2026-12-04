@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="E-cy" format="2">
+  <advance width="1200"/>
+  <unicode hex="0404"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="600" y="1374" name="top"/>
+  <outline>
+    <contour>
+      <point x="716" y="1409" type="curve" smooth="yes"/>
+      <point x="345" y="1409"/>
+      <point x="67" y="1150"/>
+      <point x="67" y="690" type="curve" smooth="yes"/>
+      <point x="67" y="218"/>
+      <point x="327" y="-34"/>
+      <point x="708" y="-34" type="curve" smooth="yes"/>
+      <point x="927" y="-34"/>
+      <point x="1078" y="48"/>
+      <point x="1179" y="145" type="curve"/>
+      <point x="1034" y="321" type="line"/>
+      <point x="953" y="264"/>
+      <point x="866" y="214"/>
+      <point x="730" y="214" type="curve" smooth="yes"/>
+      <point x="550" y="214"/>
+      <point x="417" y="328"/>
+      <point x="401" y="577" type="curve"/>
+      <point x="914" y="577" type="line"/>
+      <point x="914" y="829" type="line"/>
+      <point x="401" y="829" type="line"/>
+      <point x="421" y="1065"/>
+      <point x="562" y="1172"/>
+      <point x="737" y="1172" type="curve" smooth="yes"/>
+      <point x="842" y="1172"/>
+      <point x="923" y="1135"/>
+      <point x="1006" y="1079" type="curve"/>
+      <point x="1160" y="1257" type="line"/>
+      <point x="1042" y="1350"/>
+      <point x="915" y="1409"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

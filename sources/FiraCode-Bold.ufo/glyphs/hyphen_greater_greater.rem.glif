@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen_greater_greater.rem" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="-385" y="1288" type="line"/>
+      <point x="-593" y="1110" type="line"/>
+      <point x="-453" y="962" type="line" smooth="yes"/>
+      <point x="-367" y="871"/>
+      <point x="-296" y="801"/>
+      <point x="-212" y="749" type="curve"/>
+      <point x="-2183" y="749" type="line"/>
+      <point x="-2183" y="492" type="line"/>
+      <point x="-216" y="492" type="line"/>
+      <point x="-297" y="436"/>
+      <point x="-372" y="366"/>
+      <point x="-453" y="280" type="curve" smooth="yes"/>
+      <point x="-593" y="131" type="line"/>
+      <point x="-385" y="-47" type="line"/>
+      <point x="219" y="621" type="line"/>
+    </contour>
+    <component base="_part.arrowhead"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>_part.arrowhead</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

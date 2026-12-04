@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar_bar_hyphen_start.seq.cv30" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="1220" y="684" type="line"/>
+      <point x="250" y="684" type="line"/>
+      <point x="250" y="568" type="line"/>
+      <point x="1220" y="568" type="line"/>
+    </contour>
+    <component base="bar.cv30" xOffset="-342"/>
+    <component base="bar.cv30" xOffset="-856"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PCC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightTabArrow" format="2">
+  <advance width="1200"/>
+  <unicode hex="21E5"/>
+  <outline>
+    <contour>
+      <point x="927" y="1109" type="line"/>
+      <point x="927" y="143" type="line"/>
+      <point x="1191" y="143" type="line"/>
+      <point x="1191" y="1109" type="line"/>
+    </contour>
+    <contour>
+      <point x="388" y="1098" type="line"/>
+      <point x="388" y="755" type="line"/>
+      <point x="29" y="755" type="line"/>
+      <point x="29" y="497" type="line"/>
+      <point x="388" y="497" type="line"/>
+      <point x="388" y="154" type="line"/>
+      <point x="893" y="626" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

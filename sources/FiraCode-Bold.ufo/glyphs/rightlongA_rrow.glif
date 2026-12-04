@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightlongArrow" format="2">
+  <advance width="1200"/>
+  <unicode hex="27F6"/>
+  <outline>
+    <contour>
+      <point x="645" y="1298" type="line"/>
+      <point x="438" y="1120" type="line"/>
+      <point x="578" y="968" type="line" smooth="yes"/>
+      <point x="660" y="878"/>
+      <point x="733" y="808"/>
+      <point x="818" y="755" type="curve"/>
+      <point x="0" y="755" type="line"/>
+      <point x="0" y="497" type="line"/>
+      <point x="815" y="497" type="line"/>
+      <point x="733" y="442"/>
+      <point x="659" y="372"/>
+      <point x="578" y="284" type="curve" smooth="yes"/>
+      <point x="438" y="132" type="line"/>
+      <point x="645" y="-46" type="line"/>
+      <point x="1250" y="626" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2022/05/22 20:54:11</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

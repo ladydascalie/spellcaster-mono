@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.strike" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="733" y="1465" type="line"/>
+      <point x="291" y="-181" type="line"/>
+      <point x="467" y="-226" type="line"/>
+      <point x="909" y="1420" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:04:00</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

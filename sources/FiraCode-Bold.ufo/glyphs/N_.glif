@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="N" format="2">
+  <advance width="1200"/>
+  <unicode hex="004E"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="619" y="1374" name="top"/>
+  <outline>
+    <contour>
+      <point x="698" y="0" type="line"/>
+      <point x="1096" y="0" type="line"/>
+      <point x="1096" y="1374" type="line"/>
+      <point x="817" y="1374" type="line"/>
+      <point x="817" y="851" type="line" smooth="yes"/>
+      <point x="817" y="604"/>
+      <point x="845" y="403"/>
+      <point x="867" y="277" type="curve"/>
+      <point x="513" y="1374" type="line"/>
+      <point x="104" y="1374" type="line"/>
+      <point x="104" y="0" type="line"/>
+      <point x="383" y="0" type="line"/>
+      <point x="383" y="515" type="line" smooth="yes"/>
+      <point x="383" y="757"/>
+      <point x="351" y="985"/>
+      <point x="333" y="1104" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:44:40</string>
+    </dict>
+  </lib>
+</glyph>

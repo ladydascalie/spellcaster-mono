@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="models" format="2">
+  <advance width="1200"/>
+  <unicode hex="22A7"/>
+  <outline>
+    <contour>
+      <point x="454" y="710" type="line"/>
+      <point x="954" y="710" type="line"/>
+      <point x="954" y="954" type="line"/>
+      <point x="454" y="954" type="line"/>
+    </contour>
+    <contour>
+      <point x="570" y="1156" type="line"/>
+      <point x="306" y="1156" type="line"/>
+      <point x="306" y="94" type="line"/>
+      <point x="570" y="94" type="line"/>
+    </contour>
+    <contour>
+      <point x="454" y="290" type="line"/>
+      <point x="954" y="290" type="line"/>
+      <point x="954" y="534" type="line"/>
+      <point x="454" y="534" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.dnom" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="585" y="-20" type="line"/>
+      <point x="894" y="509" type="line"/>
+      <point x="894" y="642" type="line"/>
+      <point x="308" y="642" type="line"/>
+      <point x="308" y="479" type="line"/>
+      <point x="656" y="479" type="line"/>
+      <point x="375" y="65" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:59:17</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="deleteFormTwo-control" format="2">
+  <advance width="1200"/>
+  <unicode hex="2425"/>
+  <outline>
+    <contour>
+      <point x="233" y="0" type="line"/>
+      <point x="1182" y="1386" type="line"/>
+      <point x="973" y="1386" type="line"/>
+      <point x="24" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="651" y="0" type="line"/>
+      <point x="1200" y="802" type="line"/>
+      <point x="1200" y="1112" type="line"/>
+      <point x="442" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="270" type="line"/>
+      <point x="764" y="1386" type="line"/>
+      <point x="555" y="1386" type="line"/>
+      <point x="0" y="575" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 21:57:02</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

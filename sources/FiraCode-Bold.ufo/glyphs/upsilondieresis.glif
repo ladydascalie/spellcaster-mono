@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondieresis" format="2">
+  <advance width="1200"/>
+  <unicode hex="03CB"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="600" y="1423" name="top"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="dieresis" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025/02/08 14:45:07</string>
+    </dict>
+  </lib>
+</glyph>

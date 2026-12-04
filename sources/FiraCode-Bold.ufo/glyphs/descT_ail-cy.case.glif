@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="descTail-cy.case" format="2">
+  <advance width="1200"/>
+  <anchor x="336" y="0" name="_bottom"/>
+  <anchor x="-73" y="0" name="_bottomleft"/>
+  <anchor x="350" y="0" name="_bottomright"/>
+  <outline>
+    <contour>
+      <point x="510" y="304" type="line"/>
+      <point x="71" y="304" type="line"/>
+      <point x="75" y="0" type="line"/>
+      <point x="121" y="0" type="line"/>
+      <point x="41" y="-349" type="line"/>
+      <point x="312" y="-349" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/04/05 22:02:39</string>
+    </dict>
+  </lib>
+</glyph>

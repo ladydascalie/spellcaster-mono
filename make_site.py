@@ -324,6 +324,30 @@ def metrics(path: pathlib.Path) -> dict[str, float]:
     }
 
 
+def ink_room(font: TTFont) -> dict[int, tuple[float, float]]:
+    """Room the drawer leaves for a glyph, in em: how far the ink reaches left
+    of the origin, and how far it reaches right of the advance box.
+
+    A combining mark is drawn on a base letter, so its ink starts a cell right.
+    Glyphs that stay inside the advance box are left out of the map.
+    """
+    upm = font["head"].unitsPerEm
+    glyf, hmtx = font["glyf"], font["hmtx"]
+    slack = upm // 100
+    out: dict[int, tuple[float, float]] = {}
+    for cp, name in font.getBestCmap().items():
+        glyph = glyf[name]
+        if glyph.numberOfContours == 0:
+            continue
+        adv = hmtx[name][0]
+        base = adv if unicodedata.category(chr(cp)) == "Mn" else 0
+        lo = max(0, -(base + glyph.xMin))
+        hi = max(adv, base + glyph.xMax)
+        if lo > slack or hi > adv + slack:
+            out[cp] = (round(lo / upm, 3), round(hi / upm, 3))
+    return out
+
+
 def guides(m: dict[str, float]) -> str:
     """Dotted lines at the metrics, drawn inside the glyph box."""
     def hline(pos: float, label: str) -> str:
@@ -382,7 +406,7 @@ def chip(index: int, weight: str) -> str:
     return f'<button data-w="w{index}"{on}>{weight}</button>'
 
 
-def cell(cp: int) -> str:
+def cell(cp: int, ink: tuple[float, float] | None) -> str:
     ch = chr(cp)
     name = unicodedata.name(ch, "")
     category = unicodedata.category(ch)
@@ -390,6 +414,8 @@ def cell(cp: int) -> str:
     classes = [c for c in ("blank" if blank else "",
                            "mark" if category == "Mn" else "") if c]
     attr = f' class="{" ".join(classes)}"' if classes else ""
+    if ink:
+        attr += f' data-ink="{ink[0]:.3f} {ink[1]:.3f}"'
     title = f"U+{cp:04X} {name.title()}" if name else f"U+{cp:04X}"
     return (f'<figure{attr}'
             f' data-cp="{cp:04X}" data-ch="{html.escape("" if blank else ch)}"'
@@ -405,11 +431,11 @@ def blocks_of(cmap) -> list[tuple[str, list[int]]]:
     return sorted(groups.items(), key=lambda kv: kv[1][0])
 
 
-def charset(cmap) -> str:
+def charset(cmap, ink) -> str:
     out = []
     for name, cps in blocks_of(cmap):
         opened = name in OPEN_BLOCKS
-        body = "".join(cell(cp) for cp in cps)
+        body = "".join(cell(cp, ink.get(cp)) for cp in cps)
         out.append(
             f'<details class="block" data-block="{html.escape(name)}"'
             f' data-open="{int(opened)}"{" open" if opened else ""}>'
@@ -473,6 +499,8 @@ $('#close').addEventListener('click', () => {
 
 const glyph = $('#glyph');
 const big = $('#big');
+const stage = $('#gstage');
+const adv = parseFloat(getComputedStyle(stage).getPropertyValue('--adv')) || 0.64;
 let glyphChar = '';
 const bytes = new TextEncoder();
 
@@ -496,6 +524,9 @@ function show(fig, push = true) {
   $$('.cgrid figure.sel').forEach((f) => f.classList.remove('sel'));
   fig.classList.add('sel');
   const mark = fig.classList.contains('mark');
+  const [lo, hi] = fig.dataset.ink ? fig.dataset.ink.split(' ') : [0, adv];
+  stage.style.setProperty('--lo', lo);
+  stage.style.setProperty('--hi', hi);
   glyphChar = ch;
   big.textContent = mark ? 'e' + ch : ch;
   big.classList.toggle('blank', fig.classList.contains('blank'));
@@ -658,8 +689,9 @@ details.block .cnt { color:var(--faint); font-size:11px; }
 .cgrid figure.blank span { border-bottom:1px dotted var(--faint); min-width:22px; }
 .cgrid figcaption { font:9px/1.6 ui-monospace,monospace; color:var(--faint);
   letter-spacing:.02em; }
-#glyph { position:fixed; top:64px; right:16px; bottom:16px;
-  width:min(400px, calc(100vw - 32px)); z-index:4; display:flex;
+#glyph { --panel:min(400px, calc(100vw - 32px));
+  position:fixed; top:64px; right:16px; bottom:16px;
+  width:var(--panel); z-index:4; display:flex;
   flex-direction:column; padding:14px 18px 18px; background:var(--surface);
   border:1px solid var(--border); border-radius:10px; overflow:auto;
   box-shadow:0 18px 60px rgba(0, 0, 0, .45); }
@@ -672,9 +704,14 @@ details.block .cnt { color:var(--faint); font-size:11px; }
   border-radius:5px; cursor:pointer; }
 #glyph header button:hover, #gcopy:hover { color:var(--fg); border-color:var(--accent); }
 .bigshelf { flex:1; display:grid; place-items:center; min-height:200px;
-  padding:10px 0; }
-.glyphbox { position:relative; font-size:min(40vh, 300px); width:.64em;
-  height:1.38em; }
+  padding:10px 12px; }
+.glyphstage { --lo:0; --hi:.64; --adv:.64;
+  position:relative; height:1.38em;
+  width:calc((var(--lo) + var(--hi)) * 1em);
+  font-size:min(40vh, 300px,
+    calc((var(--panel) - 60px) / (var(--lo) + var(--hi)))); }
+.glyphbox { position:absolute; top:0; left:calc(var(--lo) * 1em);
+  width:calc(var(--adv) * 1em); height:1.38em; }
 #big { display:block; font-family:var(--spec); font-size:1em;
   line-height:1.38; white-space:nowrap; }
 #big.blank { position:absolute; left:0; bottom:.295em; width:.45em; height:0;
@@ -698,8 +735,8 @@ html.nogrid .gline, html.nogrid .gvline, html.nogrid .glabel { display:none; }
   letter-spacing:.1em; text-transform:uppercase; }
 #glyph dd { margin:0; font:12px/1.7 ui-monospace,monospace; word-break:break-word; }
 #gcopy { align-self:flex-start; }
-@media (max-width:520px) { #glyph { top:0; right:0; bottom:0; width:100vw;
-  border:0; border-radius:0; } }
+@media (max-width:520px) { #glyph { --panel:100vw; top:0; right:0; bottom:0;
+  width:var(--panel); border:0; border-radius:0; } }
 
 .dl { display:flex; flex-wrap:wrap; gap:10px; }
 .dl a { border:1px solid var(--border); border-radius:6px; padding:7px 12px; }
@@ -733,7 +770,9 @@ def main() -> None:
         for lang, lexer, src, note in SAMPLES)
 
     all_blocks = blocks_of(cmap)
-    guide_html = guides(metrics(BUILD / built("Regular")))
+    m = metrics(BUILD / built("Regular"))
+    guide_html = guides(m)
+    stage_style = f' style="--adv:{m["adv"]:.3f};--hi:{m["adv"]:.3f}"'
     doc = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -793,7 +832,7 @@ derivative, retuned for a coding texture I like better. Six weights, hinted,
 <p class="hint">Every code point in the Regular weight, grouped by Unicode
 block. Search by character, code point, or Unicode name. Click a glyph to copy
 it.</p>
-{charset(cmap)}
+{charset(cmap, ink_room(regular))}
 </section>
 
 <section id="download">
@@ -813,7 +852,9 @@ it.</p>
 <button id="gclose">close</button>
 </div></header>
 <div class="bigshelf">
+<div class="glyphstage" id="gstage"{stage_style}>
 <div class="glyphbox" id="gbox">{guide_html}<span id="big"></span></div>
+</div>
 </div>
 <p id="gnote" class="bignote"></p>
 <dl>

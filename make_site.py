@@ -7,7 +7,8 @@ ladder, then the whole character set grouped by Unicode block with a search
 box that takes a character, a code point or a Unicode name. Everything is
 highlighted and grouped at build time with Pygments and the built font's own
 cmap; the client script is only the theme toggle, the weight switch, the filter
-and the click-to-enlarge glyph panel. The TTFs ship beside the page, so nothing on it can fall back to the
+and the click-to-enlarge glyph panel, whose open glyph lives in the URL
+fragment (#U+0041), so a symbol is linkable. The TTFs ship beside the page, so nothing on it can fall back to the
 reader's own font.
 
 Usage: .venv/bin/python make_site.py
@@ -475,7 +476,22 @@ const big = $('#big');
 let glyphChar = '';
 const bytes = new TextEncoder();
 
-function show(fig) {
+function openCp(hex) {
+  const fig = document.querySelector(`figure[data-cp="${hex}"]`);
+  if (!fig) return false;
+  fig.closest('details').open = true;
+  show(fig, false);
+  return true;
+}
+
+function applyHash() {
+  const m = location.hash.match(/^#?[Uu]\\+?([0-9A-Fa-f]{1,6})$/);
+  if (m && openCp(m[1].toUpperCase().padStart(4, '0'))) return;
+  if (!glyph.hidden) hide(false);
+}
+
+function show(fig, push = true) {
+  if (push) history.pushState(null, '', '#U+' + fig.dataset.cp);
   const ch = fig.dataset.ch;
   $$('.cgrid figure.sel').forEach((f) => f.classList.remove('sel'));
   fig.classList.add('sel');
@@ -495,7 +511,8 @@ function show(fig) {
   glyph.hidden = false;
 }
 
-function hide() {
+function hide(clear = true) {
+  if (clear) history.pushState(null, '', location.pathname + location.search);
   glyph.hidden = true;
   $$('.cgrid figure.sel').forEach((f) => f.classList.remove('sel'));
 }
@@ -508,6 +525,10 @@ $('#gclose').addEventListener('click', hide);
 $('#ggrid').addEventListener('change', (e) => {
   root.classList.toggle('nogrid', !e.target.checked);
 });
+
+window.addEventListener('popstate', applyHash);
+window.addEventListener('hashchange', applyHash);
+applyHash();
 $('#gcopy').addEventListener('click', (e) => {
   navigator.clipboard?.writeText(glyphChar);
   e.target.textContent = 'copied';

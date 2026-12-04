@@ -33,6 +33,27 @@ a fraction of a pixel of ease and are not adopted.
 
 wacute, wcircumflex, wdieresis, wgrave and uni051D are components of w with
 no offset and follow automatically.
+
+Those constants are the reference's own, so they carry its absolute stroke
+thickness. Copied onto a heavier master they leave w light, and that is what
+the operator saw at Bold: our Bold master's n stem is 0.306 xh against the
+reference Bold's 0.229, so the reference's Bold row drew w at a 0.200
+mid-height run where the family runs 0.306, and at an ink area 0.83 of the
+o's where the reference holds about 1.09 in every weight.
+
+The Bold row is solved for our master instead. The thickness constants take
+the reference's weight ratio (top flat 0.233 -> 0.297 of the ink width, cap
+0.087 -> 0.140) and the crossing and the valley continue the reference's own
+fall and rise past its Bold (N 0.316 -> 0.250, V 0.222 -> 0.300). That puts w
+at 0.99 of the o's ink area, its outer stroke at 0.25 and its middle stroke at
+0.22 at mid-height, against 0.20 and 0.21 in the reference Bold, with the ink
+width unchanged at 0.978.
+
+The middle stroke sets the ceiling: past a 0.30 top flat the valley's notch
+closes and w reads as a block. Light keeps the reference's absolute
+constants. Our Light stem is 0.120 against the reference's 0.133, so that row
+already sits above its master's weight, and thinning it would cost the
+legibility this patch exists to restore.
 """
 
 from ufoLib2.objects import Contour, Point
@@ -41,8 +62,8 @@ from ufoLib2.objects import Contour, Point
 CLASS = {
     "Light": dict(f=0.144, lean=0.151, lean_i=0.117,
                   A=0.711, capw=0.046, N=0.453, V=0.122),
-    "Bold":  dict(f=0.233, lean=0.153, lean_i=0.098,
-                  A=0.713, capw=0.087, N=0.316, V=0.222),
+    "Bold":  dict(f=0.297, lean=0.153, lean_i=0.060,
+                  A=0.713, capw=0.140, N=0.250, V=0.300),
 }
 
 

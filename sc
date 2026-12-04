@@ -9,6 +9,7 @@
 #   ./sc zoom [fontA fontB]     glyph grid, x-height normalised
 #   ./sc focus <characters>     those glyphs only, large, against the target
 #   ./sc compare [fontA fontB]  text rows, x-height normalised
+#   ./sc site                   regenerate docs/, the GitHub Pages page
 #
 # Every screenshot passes check_fonts.py first, so a silent fallback to Noto
 # cannot reach an image.
@@ -90,6 +91,9 @@ case "$cmd" in
   compare)
     $PY make_compare.py "$@"
     shoot compare 1700 1800
+    ;;
+  site)
+    $PY make_site.py
     ;;
   *)
     echo "unknown command: $cmd" >&2

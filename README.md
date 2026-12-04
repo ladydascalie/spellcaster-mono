@@ -32,6 +32,7 @@ silent fallback to another font cannot reach a picture.
 ./sc compare / zoom    # whole-glyph pages, x-height normalised
 ./sc catalog           # every cv/ss alternate the source ships
 ./sc install           # copy weights into ~/.local/share/fonts
+./sc site              # regenerate docs/, the GitHub Pages page
 ```
 
 `analyze.py FONT_A FONT_B [glyphs...]` reports per-glyph ink box, stem width,
@@ -61,6 +62,19 @@ from that measurement.
 | 15_g_ear | ear flattened into the bowl's top |
 | 16_serifs | i-family bottom serif overhangs and band |
 | 17_nerd | Nerd Font icons added to every build |
+
+## The site
+
+`make_site.py` renders `docs/` for
+[GitHub Pages](https://ladydascalie.github.io/spellcaster-mono/): eight code
+specimens behind language tabs, the specimen weight switchable, editor sizes,
+the weight ladder, and the whole character set grouped by Unicode block with a
+search that takes a character, a code point (U+2500) or a Unicode name. It
+reads the built TTFs, so run `./sc build` first.
+
+```
+./sc site
+```
 
 ## Nerd icons
 

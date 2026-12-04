@@ -5,10 +5,6 @@ coding texture I like better: a wider cell, a taller x-height, square dots,
 and every glyph whose shape annoyed me at a terminal redrawn. Six weights,
 hinted, with Nerd Font icons baked in.
 
-```
-aiIlL1|  rnm ggQ  8008 O0o  tTfFj  0123456789
-```
-
 ## Install
 
 Arch, or anything with `fc-cache`:

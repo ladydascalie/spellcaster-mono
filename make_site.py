@@ -188,6 +188,7 @@ a:hover { text-decoration:underline; }
   overflow-x:auto; }
 .sizer .px { font:10px/1.8 ui-monospace,monospace; color:var(--faint);
   letter-spacing:.12em; text-transform:uppercase; }
+.sizer .stack { font-size:var(--fs); line-height:1.55; }
 .codehead { font:600 10px/1 ui-monospace,monospace; color:var(--dim);
   letter-spacing:.14em; text-transform:uppercase; padding:9px 14px;
   border-bottom:1px solid var(--border); }
@@ -260,9 +261,9 @@ derivative, retuned for a coding texture I like better. Six weights, hinted,
 
 <h2>editor sizes</h2>
 <hr>
-<div class="sizer" style="--fs:13px"><div class="px">13px</div><div class="stack sR hl" contenteditable="true" spellcheck="false">for i := 0; i &lt; len(xs); i++ {{ sum += xs[i] * 3.14159 }}</div></div>
-<div class="sizer" style="--fs:15px"><div class="px">15px</div><div class="stack sR hl" contenteditable="true" spellcheck="false">for i := 0; i &lt; len(xs); i++ {{ sum += xs[i] * 3.14159 }}</div></div>
-<div class="sizer" style="--fs:16px"><div class="px">16px</div><div class="stack sR hl" contenteditable="true" spellcheck="false">for i := 0; i &lt; len(xs); i++ {{ sum += xs[i] * 3.14159 }}</div></div>
+<div class="sizer" style="--fs:13px"><div class="px">13px</div><div class="stack sR hl" contenteditable="true" spellcheck="false">for i := 0; i &lt; len(xs); i++ {{ sum += xs[i] * 3.14159 }}  // phase shows at the edges</div></div>
+<div class="sizer" style="--fs:15px"><div class="px">15px</div><div class="stack sR hl" contenteditable="true" spellcheck="false">for i := 0; i &lt; len(xs); i++ {{ sum += xs[i] * 3.14159 }}  // phase shows at the edges</div></div>
+<div class="sizer" style="--fs:16px"><div class="px">16px</div><div class="stack sR hl" contenteditable="true" spellcheck="false">for i := 0; i &lt; len(xs); i++ {{ sum += xs[i] * 3.14159 }}  // phase shows at the edges</div></div>
 
 <h2>ligatures and punctuation</h2>
 <hr>
